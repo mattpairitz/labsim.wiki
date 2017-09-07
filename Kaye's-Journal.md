@@ -1,3 +1,4 @@
 # Kaye's Work Log #
-## 09/06/2017 (2 hours) ##
-Completed git bootcamp, intial organization and establishment of ideas for upcoming sponsor meeting.
+## 09/06/2017 (1.5 hours) ##
+Completed git bootcamp.
+![](https://imgur.com/a/fe4l9)
