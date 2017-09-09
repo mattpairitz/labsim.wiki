@@ -33,10 +33,10 @@
 ## Anticipated Platform/Tooling
 
 ## Relevant Ethical Principles
-** THESE ARE JUST A FEW I WAS THINKING SO FEEL FREE TO EDIT **
-** 1.01. ** Accept full responsibility of their own work
-** 2.06. ** Identify, document, collect evidence and report to the client or the employer promptly if, in their opinion, a project is likely to fail, to prove too expensive, to violate intellectual property law, or otherwise to be problematic.
-** 3.02. ** Ensure proper and achievable goals and objectives for any project on which they work or propose.
+**THESE ARE JUST A FEW I WAS THINKING SO FEEL FREE TO EDIT**
+**1.01.** Accept full responsibility of their own work
+**2.06.** Identify, document, collect evidence and report to the client or the employer promptly if, in their opinion, a project is likely to fail, to prove too expensive, to violate intellectual property law, or otherwise to be problematic.
+**3.02.** Ensure proper and achievable goals and objectives for any project on which they work or propose.
 ** 3.07. ** Strive to fully understand the specifications for software on which they work.
 ** 3.08. ** Ensure that specifications for software on which they work have been well documented, satisfy the users’ requirements and have the appropriate approvals.
 ** 7.02. ** Assist colleagues in professional development.
