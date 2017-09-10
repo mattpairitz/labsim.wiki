@@ -7,8 +7,8 @@
 **Kaye Suarez** : Kaye has a unique combination of a double major in Computer Science and Dance.  In the near future, she looks to pioneer new ways to combine arts and technology through the creation of dance specific software or applications.  Kaye is most interested in the creation and development of web applications and the integration of computer graphics.  Her strengths and abilities are mostly in front-end development and design.  She is most experienced with HTML, CSS and JavaScript.
   
   
-**Jacob Zelasko**
-  
+**Jacob Zelasko** : Jacob is a Computer Science major with a strong background in database management and web applications. Through his course work at Grand Valley State University and with an internship as a business developer, he has acquired the tools needed to be a strong back-end web developer. Coincidentally, he has also taken a few chemistry courses at GVSU, and as such will be a potential boon to the equation-based mathematics behind the project. He is proficient in JavaScript, MySQL, and PHP.
+
    
 ## Anticipation of Growth Areas
 
@@ -19,7 +19,7 @@
 **Kaye Suarez** : Kaye's areas of growth within this project will be within the integration of a robust amount of computer graphics with the functionality of the web application.  She has a small exposure to computer graphics, but in order to complete the application, she will need to familiarize herself with more knowledge in this area.  Kaye also has a limited chemistry background, so any additional exposure and research of this information would benefit the creation of the application as well as improve her contributions.  Besides growths in the technical aspect, Kaye anticipates she will improve her ability as a member of a software development team through this process.   
   
   
-**Jacob Zelasko**
+**Jacob Zelasko** : Jacob will need to do the majority of his research on the mathematics behind realistic collision physics of procedurally generated objects, as well as refreshing his knowledge of JavaScript. In addition, he'll need to become more proficient at staying organized with a software configuration management system (Git) in order to be a productive member of the team.
   
    
 
@@ -33,8 +33,6 @@
 ## Anticipated Platform/Tooling
 
 ## Relevant Ethical Principles
-**THESE ARE JUST A FEW I WAS THINKING SO FEEL FREE TO EDIT** - Kaye
-
 
 **1.01.** Accept full responsibility of their own work.
 
