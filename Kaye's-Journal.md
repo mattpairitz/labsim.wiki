@@ -8,8 +8,10 @@ Reviewed product proposal and organized list of meeting talking points.
 Final preparations for meeting and initial sponsor meeting.
 ## 09/09/2017 (2 hours) ##
 Additions to prospectus and organized meeting notes.
+## 09/10/2017 (2 hours) ##
+Additions to various sections of prospectus.
 
 
 
 
-## Total Hours: 5.75 Hours ##
+## Total Hours: 7.75 Hours ##
