@@ -26,11 +26,24 @@
 # Project Description
 
 ## Background
-(may be an optional section; to be determined)
+Visual aids are created and integrated within everyday scenarios because they provide another gateway to understanding a topic.  This is specifically true in many educational environments.  Chemistry is a subject that involves a majority of hands on learning and experience that is constrained by both lab time and equipment.  For this capstone, we will be creating a virtual chemistry lab environment that will assist students in learning and exploring fundamentals of buffer solutions.  This application will present both qualitative and quantitative representations of chemical reactions on an easy, accessible platform for both educators and students.  
 
 ## Description of Intended Features/Backlog
+1. Build a buffer solution from a list of options with ability to adjust input values (concentration and volume).
+2. Provide magnified view of chemical interactions.
+3. Option to add adjustable inputs of strong acids and strong bases to a solution.
+4. Display accurate interactions and outputs from the addition of strong acids and strong bases with the buffer solution.
+5. Highlight and focus on the movement and interactions of a single anion.
+6. Provide various outputs of interactions (quantitative and graphical representations of pH and particle ratio).
+7. Continuous ability to observe and experiment with the various components of buffer solutions.
+8. Provide descriptions as user interacts with the application.
 
 ## Anticipated Platform/Tooling
+* HTML and CSS : to handle creation and design of overall web application.
+* JavaScript : to handle main functionality of capturing, calculating and reporting data.
+* WebGL (Web Graphics Library) : JavaScript API for rendering interactive 3D and 2D graphics will be used to create visuals for simulations.
+* Three.js : a JavaScript library/API that uses WebGL will also be used to create the graphics for the simulations.
+* Possible implemented data storage process for easier access to chemical components and computations.
 
 ## Relevant Ethical Principles
 
