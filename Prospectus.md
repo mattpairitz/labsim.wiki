@@ -1,7 +1,7 @@
 # Team Description
 ## Summary of Technical Strengths
 
-**Matt Pairitz**
+**Matt Pairitz** : Matt is majoring in Computer Science and minoring in Philosophy. He is looking to use his experience with React and data visualization libraries like D3.js to make a good user experience.  
   
   
 **Kaye Suarez** : Kaye has a unique combination of a double major in Computer Science and Dance.  In the near future, she looks to pioneer new ways to combine arts and technology through the creation of dance specific software or applications.  Kaye is most interested in the creation and development of web applications and the integration of computer graphics.  Her strengths and abilities are mostly in front-end development and design.  She is most experienced with HTML, CSS and JavaScript.
@@ -13,7 +13,7 @@
 ## Anticipation of Growth Areas
 
 
-**Matt Pairitz**
+**Matt Pairitz** : Matt's area of growth for this project will be in the start-up phase. He has gotten experience with writing code on already existing projects but now he will see how to set up a project and workflow in a way he and his teammates will understand. Once that is all in place, we will work together on making a continuous improvements to the application.
   
   
 **Kaye Suarez** : Kaye's areas of growth within this project will be within the integration of a robust amount of computer graphics with the functionality of the web application.  She has a small exposure to computer graphics, but in order to complete the application, she will need to familiarize herself with more knowledge in this area.  Kaye also has a limited chemistry background, so any additional exposure and research of this information would benefit the creation of the application as well as improve her contributions.  Besides growths in the technical aspect, Kaye anticipates she will improve her ability as a member of a software development team through this process.   
