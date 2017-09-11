@@ -6,10 +6,13 @@ Contact with sponsor about meeting time/place
 Brainstormed batch of questions for first sponsor meeting
 ## 09/08/2017 (1 hour) ##
 Initial sponsor meeting
+## 09/09/2017 (1 hour) ##
+Git bootcamp
+
 ## 09/10/2017 (3 hours) ##
 Beginning process of setting up development environment
 
 
 
 
-## Total Hours: 6 Hours ##
+## Total Hours: 7 Hours ##
