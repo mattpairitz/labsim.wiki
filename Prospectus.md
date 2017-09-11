@@ -40,10 +40,11 @@ Visual aids are created and integrated within everyday scenarios because they pr
 
 ## Anticipated Platform/Tooling
 * HTML and CSS : to handle creation and design of overall web application.
-* JavaScript : to handle main functionality of capturing, calculating and reporting data.
+* React.js/JSX : used to handle the view of the application and handle any changes the user makes
 * WebGL (Web Graphics Library) : JavaScript API for rendering interactive 3D and 2D graphics will be used to create visuals for simulations.
 * Three.js : a JavaScript library/API that uses WebGL will also be used to create the graphics for the simulations.
 * Possible implemented data storage process for easier access to chemical components and computations.
+* D3/D3plus.js : for data visualization
 
 ## Relevant Ethical Principles
 
