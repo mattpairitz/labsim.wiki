@@ -10,8 +10,10 @@ Final preparations for meeting and initial sponsor meeting.
 Additions to prospectus and organized meeting notes.
 ## 09/10/2017 (2 hours) ##
 Additions to various sections of prospectus.
+## 09/12/2017 (1.5 hours) ##
+Submitted issues for Sprint 1 and started organization of feasibility study.
 
 
 
 
-## Total Hours: 7.75 Hours ##
+## Total Hours: 9.25 Hours ##
