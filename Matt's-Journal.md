@@ -11,8 +11,11 @@ Git bootcamp
 ![](https://github.com/mattpairitz/bootcamp-git/blob/master/Screen%20Shot%202017-09-10%20at%201.51.32%20PM.png)
 ## 09/10/2017 (3 hours) ##
 Beginning process of setting up development environment
+## 09/11/2017 (1 hour) ##
+Worked on react component
+## 09/10/2017 (1 hour) ##
+committed react demo, removed extraneous files
 
 
 
-
-## Total Hours: 7 Hours ##
+## Total Hours: 9 Hours ##
