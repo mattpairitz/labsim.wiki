@@ -15,7 +15,11 @@ Beginning process of setting up development environment
 Worked on react component
 ## 09/10/2017 (1 hour) ##
 committed react demo, removed extraneous files
+## 09/11/2017 (2 hours) ##
+Finished with webpack setup
+## 09/13/2017 (3 hours) ##
+Improved react component structure, adjusted env
 
 
 
-## Total Hours: 9 Hours ##
+## Total Hours: 14 Hours ##
