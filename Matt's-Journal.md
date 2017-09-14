@@ -19,6 +19,9 @@ committed react demo, removed extraneous files
 Finished with webpack setup
 ## 09/13/2017 (3 hours) ##
 Improved react component structure, adjusted env
+## 09/14/2017 (3 hours) ##
+Closed in on structure for data to flow through. Root component will give props to children, listen for changes in all
+
 
 
 
