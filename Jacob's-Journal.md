@@ -8,4 +8,4 @@ Updated the prospectus with personal information and approved of ethical princip
 ### 9/14/2017 (1 hour):
 Project meeting with client, storyboarding ideas for layout of webpage and discussion of division of labor
 
-###Total Hours: 3
+### Total Hours: 3
