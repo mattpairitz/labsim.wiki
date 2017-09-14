@@ -25,4 +25,4 @@ Closed in on structure for data to flow through. Root component will give props 
 
 
 
-## Total Hours: 14 Hours ##
+## Total Hours: 17 Hours ##
