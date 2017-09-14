@@ -5,3 +5,5 @@ Finished git bootcamp:
 ![](https://i.imgur.com/s8hUE5H.png)
 ### 9/10/2017 (.5 hour):
 Updated the prospectus with personal information and approved of ethical principles
+### 9/14/2017 (1 hour):
+Project meeting with client, storyboarding ideas for layout of webpage and discussion of division of labor
