@@ -16,8 +16,10 @@ Submitted issues for Sprint 1 and started organization of feasibility study.
 Attended second sponsor and team meeting.
 ## 09/15/2017 (4 hours) ##
 Wrote sections of feasibility document and created user interface design sketch.
+## 09/16/2017 (2.5 hours) ##
+Wrote more sections of feasibility document and transferred information to GitHub Wiki.
 
 
 
 
-## Total Hours: 13.75 Hours ##
+## Total Hours: 16.25 Hours ##
