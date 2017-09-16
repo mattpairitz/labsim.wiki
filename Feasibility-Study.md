@@ -4,7 +4,6 @@ Matt Pairitz, Kaye Suarez and Jacob Zelasko
 ## Overview ##
 The main purpose behind the development of this application is to produce an interactive simulation that assists students in understanding the fundamentals of buffer solutions in chemistry.  The layout of the application mimics a laboratory experience and exercise without needing a lab or lab equipment.  Because it will be a tool for learning, a high priority requirement is the ability to experiment with various inputs and observe the corresponding outputs.  In order to display the outputs, defined background chemical calculations will be performed and then formatted.  In addition, the application will provide users different representations of the same information that simultaneously change as the input values are altered.
 
-
 ## Web Application Views and Components ##
 ### Basic Design ###
 The application will consist of four main display components: Beaker/Solution, Graph, Molecule and Equation.  All of these displays will be interconnected based on user inputs and calculations that correspond to the available selections.  Each view can be toggled on/off for users to be able to experience and access all representations of data independently or cohesively.  In addition, the user will also be able to reset the application to experiment with all the available input values. 
