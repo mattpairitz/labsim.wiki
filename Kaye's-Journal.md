@@ -12,8 +12,12 @@ Additions to prospectus and organized meeting notes.
 Additions to various sections of prospectus.
 ## 09/12/2017 (1.5 hours) ##
 Submitted issues for Sprint 1 and started organization of feasibility study.
+## 09/14/2017 (.5 hours) ##
+Attended second sponsor and team meeting.
+## 09/15/2017 (4 hours) ##
+Wrote sections of feasibility document and created user interface design sketch.
 
 
 
 
-## Total Hours: 9.25 Hours ##
+## Total Hours: 13.75 Hours ##
