@@ -18,8 +18,8 @@ Attended second sponsor and team meeting.
 Wrote sections of feasibility document and created user interface design sketch.
 ## 09/16/2017 (2.5 hours) ##
 Wrote more sections of feasibility document and transferred information to GitHub Wiki.
+## 09/17/2017 (3 hours) ##
+Additions to feasibility document, organization of presentation, refresh on WebGL/three.js.
 
 
-
-
-## Total Hours: 16.25 Hours ##
+## Total Hours: 19.25 Hours ##
