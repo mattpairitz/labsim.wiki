@@ -4,6 +4,12 @@ Matt Pairitz, Kaye Suarez and Jacob Zelasko
 ## Overview ##
 The main purpose behind the development of this application is to produce an interactive simulation that assists students in understanding the fundamentals of buffer solutions in chemistry.  The layout of the application mimics a laboratory experience and exercise without needing a lab or lab equipment.  Because it will be a tool for learning, a high priority requirement is the ability to experiment with various inputs and observe the corresponding outputs.  In order to display the outputs, defined background chemical calculations will be performed and then formatted.  In addition, the application will provide users different representations of the same information that simultaneously change as the input values are altered.
 
+## Languages ##
+### React.js / JSX ###
+### WebGL / three.js ###
+WebGl and three.js will be used to handle the web graphics of the application.  WebGL (Web Graphics Library) is a Javascript API for rendering 3D graphics within compatible web browsers without the need for plug-ins.  It is integrated through the use of the web page canvas elements as well as various others. The basic design of WebGL programs is control code written in JavaScript and shader code written is OpenGL Shading Language, which is executed on the GPU.  In order to assist and expedite the use this language, the three.js library will be used to create the 3D graphics.  The features of this library will allow for easier creation of geometric objects and animations.
+### D3.js / D3plus.js ###
+
 [[images/UserInterface.jpg]]
 _Figure 1: Design Layout of User Interface_
 ## Web Application Views and Components ##
