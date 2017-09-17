@@ -42,7 +42,7 @@ Ability to reset application to beginning state.
 
 Divide the simulation into multiple interconnected views / components that change simultaneously with inputs (beaker/solution view, graph view, molecular view, equation view).
 
-Proper calculations will be displayed and formatted properly within the graph view as inputs change.
+Proper calculations will be displayed and formatted within the graph view as inputs change.
 
 Additions to the molecular view of solutions will display accurate ratios between types of molecules based on concentration. 
 
