@@ -5,7 +5,7 @@
 ### Deliverables
 
 * [Prospectus](https://github.com/mattpairitz/labsim/wiki/Prospectus)
-* [Feasibility](https://github.com/mattpairitz/labsim/wiki/Feasibility-Study)
+* [Feasibility Study](https://github.com/mattpairitz/labsim/wiki/Feasibility-Study)
   * [Presentation](https://docs.google.com/presentation/d/1j1IZUfCsacHeIrqbckLOkeea6TlzwZhQrQBQubMoOPw)
 
 ### Journals
