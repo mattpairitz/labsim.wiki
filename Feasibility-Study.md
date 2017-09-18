@@ -69,7 +69,7 @@ Realistic collision animation of molecular interactions within the various solut
 Deployment of application on web for easy user access.
 
 ## Testing ##
-For individual components, unit testing will be done before each component being worked on is added to the current prototype to ensure that the component doesn’t break anything else.
+For individual components, unit testing will be done before each component being worked on is added to the current prototype to ensure that the component doesn’t break anything else. In addition, for the parts that are a bit more involved chemistry-wise, we plan on using part of our weekly meetings with the client to step through scenarios with them to ensure that everything is correct and accurate.
 
 
 Due to this application not requiring much in the way of user input, there’s a very limited amount of possible states the application can be in. As such, once all the components come together and things look the way they should, we’ll simply exhaustively test and observe every possible combination of acid/base, volume, different combination of different views and how they look with each other, and so on and so forth. This will ensure that everything is working as intended. 
