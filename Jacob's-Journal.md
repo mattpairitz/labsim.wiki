@@ -7,5 +7,6 @@ Finished git bootcamp:
 Updated the prospectus with personal information and approved of ethical principles
 ### 9/14/2017 (1 hour):
 Project meeting with client, storyboarding ideas for layout of webpage and discussion of division of labor
-
+### 9/18/2017 (3 hours):
+Reading about React.js, helping put together feasibility study, meeting with team to discuss feasibility presentation
 ### Total Hours: 3
