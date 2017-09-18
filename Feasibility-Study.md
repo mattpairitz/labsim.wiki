@@ -34,39 +34,28 @@ The Equation View displays the corresponding chemical equation to the user selec
 
 ## Sprint Planning ##
 ### Sprint 1 ###
-Separate the simulation into logical React component views.
+* Separate the simulation into logical React component views.
+* Create a selection list of Acid/Base combinations for building the buffer solutions.
+* Ability to incrementally change volume of available solutions.
+* Develop basic graphical component of initial view (beaker, solutions, molecules, etc.).
+* Produce the proper visual representations based on selections (volume of solution, type of molecules in solution).
+* Basic display of numerical outputs (pH, chemical reaction equation).
+* Ability to reset application to beginning state.
 
-Create a selection list of Acid/Base combinations for building the buffer solutions.
-
-Ability to incrementally change volume of available solutions.
-
-Develop basic graphical component of initial view (beaker, solutions, molecules, etc.).
-
-Produce the proper visual representations based on selections (volume of solution, type of molecules in solution).
-
-Basic display of numerical outputs (pH, chemical reaction equation).
-
-Ability to reset application to beginning state.
 ### Sprint 2 ###
 (Subject to change based on progress of Sprint 1.)
 
-Divide the simulation into multiple interconnected views / components that change simultaneously with inputs (beaker/solution view, graph view, molecular view, equation view).
+* Divide the simulation into multiple interconnected views / components that change simultaneously with inputs (beaker/solution view, graph view, molecular view, equation view).
+* Proper calculations will be displayed and formatted within the graph view as inputs change.
+* Additions to the molecular view of solutions will display accurate ratios between types of molecules based on concentration. 
+* Basic animation and movement of molecules within the molecule view.  
+* Ability to toggle all views / components on and off.
 
-Proper calculations will be displayed and formatted within the graph view as inputs change.
-
-Additions to the molecular view of solutions will display accurate ratios between types of molecules based on concentration. 
-
-Basic animation and movement of molecules within the molecule view.  
-
-Ability to toggle all views / components on and off.
 ### Sprint 3 ###
 (Subject to change based on progress of Sprint 2.)
-
-Integration of descriptions and annotations of various user interactions with application.
-
-Realistic collision animation of molecular interactions within the various solutions. 
-
-Deployment of application on web for easy user access.
+* Integration of descriptions and annotations of various user interactions with application.
+* Realistic collision animation of molecular interactions within the various solutions. 
+* Deployment of application on web for easy user access.
 
 ## Testing ##
 For individual components, unit testing will be done before each component being worked on is added to the current prototype to ensure that the component doesn’t break anything else. In addition, for the parts that are a bit more involved chemistry-wise, we plan on using part of our weekly meetings with the client to step through scenarios with them to ensure that everything is correct and accurate.
