@@ -6,7 +6,7 @@
 
 * [Prospectus](https://github.com/mattpairitz/labsim/wiki/Prospectus)
 * [Feasibility](https://github.com/mattpairitz/labsim/wiki/Feasibility-Study)
-  * [PowerPoint](https://docs.google.com/presentation/d/1j1IZUfCsacHeIrqbckLOkeea6TlzwZhQrQBQubMoOPw)
+  * [Presentation](https://docs.google.com/presentation/d/1j1IZUfCsacHeIrqbckLOkeea6TlzwZhQrQBQubMoOPw)
 
 ### Journals
 
