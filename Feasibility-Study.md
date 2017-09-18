@@ -6,9 +6,13 @@ The main purpose behind the development of this application is to produce an int
 
 ## Languages ##
 ### React.js / JSX ###
+React will be used to form the child components and parent container for the webapp. React also allows us to let each component have it’s own .js file which will make the process of development less prone to merge conflicts. React is often considered the V in MVC and this is exactly what we will use it for. The parent will hold all of the details that the user can change about the experiment and each child component will be passed options which, when changed, will propagate that change back to the parent for re-rendering. 
+
 ### WebGL / three.js ###
 WebGl and three.js will be used to handle the web graphics of the application.  WebGL (Web Graphics Library) is a Javascript API for rendering 3D graphics within compatible web browsers without the need for plug-ins.  It is integrated through the use of the web page canvas elements as well as various others. The basic design of WebGL programs is control code written in JavaScript and shader code written is OpenGL Shading Language, which is executed on the GPU.  In order to assist and expedite the use this language, the three.js library will be used to create the 3D graphics.  The features of this library will allow for easier creation of geometric objects and animations.
+
 ### D3.js / D3plus.js ###
+Both D3.js and D3plus.js will be used to format the data from the chemical calculations. We will use the flexibility provided by both libraries to explore how best to chart the time progression of the chemical reaction. D3plus is simply D3 wrapped with a quite a few commonly used options so which library we use will come down to a matter of preference. We chose D3 because it is open source and well-documented.
 
 [[images/UserInterface.jpg]]
 _Figure 1: Design Layout of User Interface_
@@ -64,10 +68,15 @@ Realistic collision animation of molecular interactions within the various solut
 
 Deployment of application on web for easy user access.
 
+## Testing ##
+For individual components, unit testing will be done before each component being worked on is added to the current prototype to ensure that the component doesn’t break anything else.
+
+
+Due to this application not requiring much in the way of user input, there’s a very limited amount of possible states the application can be in. As such, once all the components come together and things look the way they should, we’ll simply exhaustively test and observe every possible combination of acid/base, volume, different combination of different views and how they look with each other, and so on and so forth. This will ensure that everything is working as intended. 
+
+
 ## Work Environment ##
 The development of the application will be done using git.  Both development and production branches will be used for organizing the work flow for each team member.  For local development by each team member, various development branches will be used as new features are in production.  Once completed, the various branches will be merged to a main branch.  This will represent the most up-to-date version of the application.  In instances of collaboration within a development branch, those team members affected will negotiate who and when each can access that specific branch.  Once a final deliverable is produced, the application will be hosted at the desired location of the client.
 
 ## Division of Labor ##
-With the various front-end expertise of Matt, Jacob and Kaye and the large bulk of front-end components, each will contribute to the collection of elements that compose the application.  Matt will primarily focus on the background calculations being performed based on the available chemical components.  He will also transfer the calculations to properly formatted representations.  Jacob will handle the interactive components of the application that alter various parts of the application.  This would include acid/base combinations, solution volume, chemical equations and application reset.  Kaye will focus on the creation of the 2D and 3D graphics of the application that form the beaker/solution view and molecule view.  Jacob and Kaye will collaborate on the creation of the realistic animations of the molecules.  All members will contribute towards the proper correlations between the various views and interactions that are interconnected through the user input, chemical calculations and 2D/3D representations.
-
-[LabSim Feasibility PPT](https://docs.google.com/a/mail.gvsu.edu/presentation/d/1j1IZUfCsacHeIrqbckLOkeea6TlzwZhQrQBQubMoOPw/edit?usp=sharing)
+With the various front-end expertise of Matt, Jacob and Kaye and the large bulk of front-end components, each will contribute to the collection of elements that compose the application.  Matt will primarily focus on the dev process for the app and using React to feed data from the children to the parent component. Moving forward, he will continue to design the layout of the components and then focus on specifically on the data visualization. Jacob will develop the other components for the user to control the simulation.  This would include acid/base combinations, solution volume, chemical equations and application reset.  Kaye will focus on the creation of the 2D and 3D graphics of the application that form the beaker/solution view and molecule view.  Jacob and Kaye will collaborate on the creation of the realistic animations of the molecules.  All members will contribute towards the proper correlations between the various views and interactions that are interconnected through the user input, chemical calculations and 2D/3D representations.  
