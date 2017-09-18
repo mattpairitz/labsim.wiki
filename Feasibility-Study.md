@@ -5,7 +5,7 @@ Matt Pairitz, Kaye Suarez and Jacob Zelasko
 The main purpose behind the development of this application is to produce an interactive simulation that assists students in understanding the fundamentals of buffer solutions in chemistry.  The layout of the application mimics a laboratory experience and exercise without needing a lab or lab equipment.  Because it will be a tool for learning, a high priority requirement is the ability to experiment with various inputs and observe the corresponding outputs.  In order to display the outputs, defined background chemical calculations will be performed and then formatted.  In addition, the application will provide users different representations of the same information that simultaneously change as the input values are altered.
 
 ## Languages ##
-### React.js / JSX ###
+### React.js ###
 React will be used to form the child components and parent container for the webapp. React also allows us to let each component have it’s own .js file which will make the process of development less prone to merge conflicts. React is often considered the V in MVC and this is exactly what we will use it for. The parent will hold all of the details that the user can change about the experiment and each child component will be passed options which, when changed, will propagate that change back to the parent for re-rendering. 
 
 ### WebGL / three.js ###
@@ -31,6 +31,13 @@ The Molecule View of the application will provide the magnified representation o
 
 ### Equation View ###
 The Equation View displays the corresponding chemical equation to the user selected buffer solution.  It will use the symbolic representation of the chemical reactants and products in addition to the graphic shapes used within the Molecule View of the application. 
+
+## Approach to Software Organization ##
+### Development ###
+We are making this web app as a node project. We have all our dependencies defined in our package.json which makes it easy to pull down the code and initialize the project without having to have all of the node modules stored on github. To facilitate compilation we are using webpack. This helps bundle all of dependencies and components into a small executable.
+
+### Rationale ###
+Webpack provides an easy way to create an executable web app. There is also an command line option called --watch which allows for continuous re-compilation and hot-loading the code so changes are viewable on refresh after a save. There are still some optimizations to make to the size of our bundle and redundant dependencies. Using npm was a natural choice because all of the libraries we are using have a version on npm and node plays well with deploying as a web application.
 
 ## Sprint Planning ##
 ### Sprint 1 ###
