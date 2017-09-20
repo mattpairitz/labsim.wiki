@@ -20,8 +20,10 @@ Wrote sections of feasibility document and created user interface design sketch.
 Wrote more sections of feasibility document and transferred information to GitHub Wiki.
 ## 09/17/2017 (3 hours) ##
 Additions to feasibility document, organization of presentation, refresh on WebGL/three.js.
-## 09/17/2017 (1.5) ##
+## 09/19/2017 (1.5) ##
 Creation and basic animation of single molecule graphic.
+## 09/20/2017 (1.5) ##
+More primitive molecules.
 
 
-## Total Hours: 20.75 Hours ##
+## Total Hours: 21.25 Hours ##
