@@ -11,4 +11,6 @@ Project meeting with client, storyboarding ideas for layout of webpage and discu
 Reading about React.js, helping put together feasibility study, meeting with team to discuss feasibility presentation
 ### 9/19/2017 (3 hours):
 Reading more on React, moving dev environment to EOS, working trying to understand components and parent/child relationship
-### Total Hours: 9
+### 9/20/2017 (2.5 hours):
+Research on React and Webpack, experimenting with making slider bar work
+### Total Hours: 11.5
