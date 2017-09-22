@@ -8,7 +8,6 @@ Brainstormed batch of questions for first sponsor meeting
 Initial sponsor meeting
 ## 09/09/2017 (1 hour) ##
 Git bootcamp
-![](https://github.com/mattpairitz/bootcamp-git/blob/master/Screen%20Shot%202017-09-10%20at%201.51.32%20PM.png)
 ## 09/10/2017 (3 hours) ##
 Beginning process of setting up development environment
 ## 09/11/2017 (1 hour) ##
@@ -21,8 +20,12 @@ Finished with webpack setup
 Improved react component structure, adjusted env
 ## 09/14/2017 (3 hours) ##
 Closed in on structure for data to flow through. Root component will give props to children, listen for changes in all
+## 09/19/2017 (2 hours) ##
+Looked on npm for react sliders and attempting to integrate. Worked on a demo D3plus line plot which redraws every second
+## 09/21/2017 (2 hours) ##
+Finished d3plus graph component. More work with getting a slider working
+## 09/22/2017 (1 hour) ##
+Working demo of slider component. Uses rc-slider, have to investigate config next
 
 
-
-
-## Total Hours: 17 Hours ##
+## Total Hours: 22 Hours ##
