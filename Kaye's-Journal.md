@@ -20,10 +20,12 @@ Wrote sections of feasibility document and created user interface design sketch.
 Wrote more sections of feasibility document and transferred information to GitHub Wiki.
 ## 09/17/2017 (3 hours) ##
 Additions to feasibility document, organization of presentation, refresh on WebGL/three.js.
-## 09/19/2017 (1.5) ##
+## 09/19/2017 (1.5 hours) ##
 Creation and basic animation of single molecule graphic.
-## 09/20/2017 (1.5) ##
+## 09/20/2017 (1.5 hours) ##
 More primitive molecules.
+## 09/23/2017 (2 hours) ##
+Researching and learning ways to integrate three.js into React.
 
 
-## Total Hours: 21.25 Hours ##
+## Total Hours: 23.25 Hours ##
