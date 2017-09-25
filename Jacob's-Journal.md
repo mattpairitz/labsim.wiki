@@ -13,6 +13,6 @@ Reading about React.js, helping put together feasibility study, meeting with tea
 Reading more on React, moving dev environment to EOS, working trying to understand components and parent/child relationship
 ### 9/20/2017 (2.5 hours):
 Research on React and Webpack, experimenting with making slider bar work
-### 9/25/2017 (1.25 hours):
-Reading through changed structure of code; reading through React documentation and slider API
-### Total Hours: 12.75
+### 9/25/2017 (1.75 hours):
+Reading through changed structure of code; reading through React documentation and slider API, fixed some Webpack issues
+### Total Hours: 13.25
