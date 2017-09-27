@@ -26,6 +26,8 @@ Creation and basic animation of single molecule graphic.
 More primitive molecules.
 ## 09/23/2017 (2 hours) ##
 Researching and learning ways to integrate three.js into React.
+## 09/27/2017 (2 hours) ##
+Fixed building issues and worked on creating canvas for application. 
 
 
-## Total Hours: 23.25 Hours ##
+## Total Hours: 25.25 Hours ##
