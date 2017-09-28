@@ -15,4 +15,6 @@ Reading more on React, moving dev environment to EOS, working trying to understa
 Research on React and Webpack, experimenting with making slider bar work
 ### 9/25/2017 (1.75 hours):
 Reading through changed structure of code; reading through React documentation and slider API, fixed some Webpack issues
-### Total Hours: 13.25
+### 9/27/2017 (1.75 hours):
+Worked on bugfixing slider bar update when entering number into input box manually. Still wrestling with webpack issues. 
+### Total Hours: 15
