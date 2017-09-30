@@ -27,7 +27,11 @@ More primitive molecules.
 ## 09/23/2017 (2 hours) ##
 Researching and learning ways to integrate three.js into React.
 ## 09/27/2017 (2 hours) ##
-Fixed building issues and worked on creating canvas for application. 
+Fixed building issues and worked on creating canvas for application.
+## 09/28/2017 (1.5) ##
+Improved canvas graphics for solution and sliders.
+## 09/30/2017 (7 hours) ##
+Worked on drawing molecules and the layout for creating various molecule combinations.
 
 
-## Total Hours: 25.25 Hours ##
+## Total Hours: 33.75 Hours ##
