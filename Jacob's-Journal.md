@@ -16,5 +16,7 @@ Research on React and Webpack, experimenting with making slider bar work
 ### 9/25/2017 (1.75 hours):
 Reading through changed structure of code; reading through React documentation and slider API, fixed some Webpack issues
 ### 9/27/2017 (1.75 hours):
-Worked on bugfixing slider bar update when entering number into input box manually. Still wrestling with webpack issues. 
-### Total Hours: 15
+Worked on bugfixing slider bar update when entering number into input box manually. Still wrestling with webpack issues.
+### 9/30/2017 (3.5 hours):
+Finally fixed webpack issue. Equation bar added, added potential equation list. Still needs additional functionality. 
+### Total Hours: 18.5
