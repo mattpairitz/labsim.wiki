@@ -19,4 +19,6 @@ Reading through changed structure of code; reading through React documentation a
 Worked on bugfixing slider bar update when entering number into input box manually. Still wrestling with webpack issues.
 ### 9/30/2017 (3.5 hours):
 Finally fixed webpack issue. Equation bar added, added potential equation list. Still needs additional functionality. 
-### Total Hours: 18.5
+### 10/02/2017 (2.5 hours):
+Equation.js work, experimenting with disabling slider bar when none is selected
+### Total Hours: 21
