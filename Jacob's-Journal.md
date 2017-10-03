@@ -21,4 +21,6 @@ Worked on bugfixing slider bar update when entering number into input box manual
 Finally fixed webpack issue. Equation bar added, added potential equation list. Still needs additional functionality. 
 ### 10/02/2017 (2.5 hours):
 Equation.js work, experimenting with disabling slider bar when none is selected
+### 10/03/2017 (2 hours):
+Equation bar now works as intended, just need to fill in equations. Beginning work on disabling slider bar when none is selected.
 ### Total Hours: 21
