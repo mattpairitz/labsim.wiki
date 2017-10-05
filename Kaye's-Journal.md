@@ -34,6 +34,7 @@ Improved canvas graphics for solution and sliders.
 Worked on drawing molecules and the layout for creating various molecule combinations.
 ## 10/01/2017 (4.15 hours) ##
 Draw various molecule configurations. Molecules update with user input changes.
+## 10/04/2017 (1 hour) ##
+Created more configurations of molecules. A little code cleanup.
 
-
-## Total Hours: 37 Hours ##
+## Total Hours: 38 Hours ##
