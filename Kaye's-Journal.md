@@ -34,7 +34,8 @@ Improved canvas graphics for solution and sliders.
 Worked on drawing molecules and the layout for creating various molecule combinations.
 ## 10/01/2017 (4.15 hours) ##
 Draw various molecule configurations. Molecules update with user input changes.
-## 10/04/2017 (1 hour) ##
-Created more configurations of molecules. A little code cleanup.
-
-## Total Hours: 38 Hours ##
+## 10/04/2017 (2 hours) ##
+Created more configurations of molecules. A little code cleanup. Sprint 1 Report planning.
+## 10/06/2017 (2 hours) ##
+Outlined and organized Sprint 1 report. Writing various sections of Sprint 1 Report.
+## Total Hours: 41 Hours ##
