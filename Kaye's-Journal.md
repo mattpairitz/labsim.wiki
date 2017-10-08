@@ -38,4 +38,6 @@ Draw various molecule configurations. Molecules update with user input changes.
 Created more configurations of molecules. A little code cleanup. Sprint 1 Report planning.
 ## 10/06/2017 (2 hours) ##
 Outlined and organized Sprint 1 report. Writing various sections of Sprint 1 Report.
-## Total Hours: 41 Hours ##
+## 10/08/2017 (5.5 hours) ##
+Writing Sprint 1 report, creating Sprint 1 presentation, fixing final Sprint 1 issues.
+## Total Hours: 46.5 Hours ##
