@@ -7,6 +7,7 @@
 * [Prospectus](https://github.com/mattpairitz/labsim/wiki/Prospectus)
 * [Feasibility Study](https://github.com/mattpairitz/labsim/wiki/Feasibility-Study)
   * [Presentation](https://docs.google.com/presentation/d/1j1IZUfCsacHeIrqbckLOkeea6TlzwZhQrQBQubMoOPw)
+* [Sprint 1 Report](https://github.com/mattpairitz/labsim/wiki/Sprint-1-Report)
 
 ### Journals
 
