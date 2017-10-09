@@ -31,8 +31,11 @@ The equation view is simply a text div whose contents change based on the state 
 
 Buffer equations:
 Buffer 1 (0.1 M HA + 0.1 M NaA*):		HA + H2O ⇌ H3O+ + A
+
 Buffer 2: (0.1 M HF + 0.1 M NaF*):		HF + H2O ⇌ H3O+ + F
+
 Buffer 3: (0.1 M HClO + 0.1 M NaClO*):		HClO + H2O ⇌ H3O+ + ClO
+
 Buffer 4: (0.1 M NH4Cl + 0.10 M NH3**):		NH3 + H2O ⇌ OH + NH4+
 
 **Graphics**
