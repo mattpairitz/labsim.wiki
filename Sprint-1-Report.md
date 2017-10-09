@@ -14,17 +14,22 @@ Some of the specific tasks that we wanted to complete by the end of this Sprint 
 The functional input components include a checkbox for selecting a buffer solution and various sliders for selecting volume levels.  It also includes the selection of an acid or base with a corresponding volume slider as well. 
 
 **Buffer Checkbox**
+The user can select a buffer from the radio options and the changes will show up back on the lab bench.
 
 **Buffer Sliders**
+Slider bar for selecting volume of solution. There is also an input box so the number can be typed too.
 
 **Strong Acid / Base Checkbox and Slider**
+Radio button selection and slider volume control for the strong acid/base. This will also have an option to be disabled if 'None' is selected.
 
 ### Reactionary Components ###
 The reactionary components are the portions of the screen that grab the user input and change it accordingly.  They display value updates of the various buffer sliders, the graph view, the equation and the graphics.
 
 **Input Value Display**
+Shows the current value of the volume slider. We are still working on being able to type the number in through that box because of string and num type conversions. 
 
 **Graph View**
+When something on the selection menu changes, we want the graph to be updated appropriately. The graph takes input from the volume and selection menus. On change, the graph will be re-drawn. There are a number of improvements we can still implement for this view to make it sleeker. 
 
 **Equation View**
 
@@ -71,6 +76,8 @@ An initial issue was setting up the React environment and learning the basics an
 
 **Graph**
 
+The graph is straight forward but needs a little more looking into for full functionality. The graph updates according to changes in the selection menu but we still need to add the strong acid/base but that is just like the other two already done. We may also experiment with other libraries: D3plus has worked well with React but there is a message that obscures the graph every time the graph redraws. 
+
 **Beaker and Solution**
 
 Another issue encountered was updating the solution value of the beaker graphics.  The solution simply captures the slider values and adjusts the size of the graphic.  The complication came when there needed to be a way to convert a numerical mL value into a visual pixel change that dynamically changed with the input.  The issue was finally resolved by clearing the canvas each time the shapes were drawn.
@@ -86,9 +93,12 @@ Some of the predefined features of Sprint 2 are to clearly divide the output vie
 
 Sprint 2 will implement the various provided background chemistry calculations that need to occur in order to display outputs, such as pH and ratio of molecules.  These calculations will be used to display the data for the graph as well as provide a distribution value of molecules in each of the solutions.  The molecule graphics will be displayed in a higher quantity and also transitioned from static to simple dynamic visuals.  The equation displayed will also display molecules above the corresponding symbol.  Sprint 2 will also establish a progression of steps for the users as views will be toggled on / off based on selections.
 
+As we near the end of sprint 2 we hope to be on track to begin user testing. If the app looks good enough that we feel we could get good feedback, we have been discussing with the professor about candidates for people to work their way through a lab like a student might and give us feedback. In addition to user testing, we will start adding a test suite in too to make sure our configuration and any changes we make don't break the current build.
+
 In order to achieve these improvements, we will reconfigure some of the logic behind the functionality of certain components.
 
 ### Graph ###
+In order to improve the graph we may experiment with a new library. Having a message pop-up with every re-draw is not pleasing to the eyes. Also we need to make sure that in the case of an error, such as a user typing not a number into the input box, doesn't propagate back to the graph and break it. 
 
 ### Equation ###
 The next step for the equation view is to include the strong acid and base reactions based on the state of both the buffer and strong checkboxes. When ‘None’ is selected, Those equations are as follows:
