@@ -27,6 +27,7 @@ The reactionary components are the portions of the screen that grab the user inp
 **Graph View**
 
 **Equation View**
+
 The equation view is simply a text div whose contents change based on the state of the buffer checkbox. There are four possible equations. The equations are as follows:
 
 Buffer equations:
@@ -40,6 +41,7 @@ Buffer 3: (0.1 M HClO + 0.1 M NaClO*):		HClO + H2O ⇌ H3O+ + ClO
 Buffer 4: (0.1 M NH4Cl + 0.10 M NH3**):		NH3 + H2O ⇌ OH + NH4+
 
 **Graphics**
+
 The first portion of the graphics in Sprint 1 consist of a beaker and solution built from a static 2D rectangle and a dynamic filled rectangle area.  The beaker is a fixed size that does not move or change within the application.  However, the solution captures the slider values and converts the mL input into a change in pixels that adjusts the displayed height.
 
 The second portion of the graphics is the construction of the molecules.  The creation of each molecule is individual and then combined when creating various configurations from the user inputs.  Each molecule is drawn by calling the corresponding function that sets the correct size, shape, color and charge.  The compounds are drawn by a combination of molecule functions to form the correct shape configurations. Ex: Drawing NH4Cl would draw 1 N molecule, 4 H molecules at 90° and 1 Cl molecule.
@@ -70,9 +72,11 @@ An initial issue was setting up the React environment and learning the basics an
 **Graph**
 
 **Beaker and Solution**
+
 Another issue encountered was updating the solution value of the beaker graphics.  The solution simply captures the slider values and adjusts the size of the graphic.  The complication came when there needed to be a way to convert a numerical mL value into a visual pixel change that dynamically changed with the input.  The issue was finally resolved by clearing the canvas each time the shapes were drawn.
 
 **Drawing Molecules**
+
 Drawing the various molecules also posed various complications.  The first complication arose with finding a way to capture the individual molecules that needed to be displayed based on buffer selections.  The second complication arose when various configurations needed to be constructed as well as corresponding charges.  Currently, the molecules are drawn onto the screen statically, so they have both preset quantity and value.  This is not an ideal way of producing the display, but the first step that needed to be addressed was to create the various molecules. 
 
 ## Projected Progress ##
