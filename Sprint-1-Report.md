@@ -26,9 +26,11 @@ Radio button selection and slider volume control for the strong acid/base. This 
 The reactionary components are the portions of the screen that grab the user input and change it accordingly.  They display value updates of the various buffer sliders, the graph view, the equation and the graphics.
 
 **Input Value Display**
+
 Shows the current value of the volume slider. We are still working on being able to type the number in through that box because of string and num type conversions. 
 
 **Graph View**
+
 When something on the selection menu changes, we want the graph to be updated appropriately. The graph takes input from the volume and selection menus. On change, the graph will be re-drawn. There are a number of improvements we can still implement for this view to make it sleeker. 
 
 **Equation View**
