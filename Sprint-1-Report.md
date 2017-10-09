@@ -44,7 +44,13 @@ The first portion of the graphics in Sprint 1 consist of a beaker and solution b
 
 The second portion of the graphics is the construction of the molecules.  The creation of each molecule is individual and then combined when creating various configurations from the user inputs.  Each molecule is drawn by calling the corresponding function that sets the correct size, shape, color and charge.  The compounds are drawn by a combination of molecule functions to form the correct shape configurations. Ex: Drawing NH4Cl would draw 1 N molecule, 4 H molecules at 90° and 1 Cl molecule.
 
-INSERT IMAGE HERE
+[[images/Molecule_ShapeColor_cropped.png]]
+
+_Figure 1: Individual Molecule Shapes and Color_
+
+[[images/Sprint1Molecules.png]]
+
+_Figure 2: Example of Molecule Configurations_
 
 ## Progress Reflection ##
 For Sprint 1, we were able to complete most of our intended tasks and features.  In broad terms, the application displays the various views by capturing the user inputs and processing them. The division of the work seemed to assist our ability to complete our tasks because we were able to offer our various expertise and experience with certain portions of the application.  Some of the initial lessons that were learned were setting up the development environment for React.  Two of our team members had no prior exposure to React before this project, so most of the beginning steps for them were familiarizing themselves with its basic functionality and integrations.  If any problems occurred, our other team member was available to assist and help sort out any issues. 
