@@ -6,7 +6,7 @@ For our CIS 467 capstone project at Grand Valley State University, Team LabSim w
 The following report describes the intended progress, progress reflection, problems encountered in Sprint 1 and our projection for Team LabSim in Sprint 2.
 
 ## Intended Progress ##
-Our overall intended progress for Sprint 1 was to set up the environment as well as create various visual components of the application.   The visual components were intended to have the basic functionality of responding to user input changes.  These functional components in their simplest form grab user input and display various visual representations based on these values.
+Our overall intended progress for Sprint 1 was to set up the environment as well as create visual components of the application.   The visual components were intended to have the basic functionality of responding to user input changes.  These functional components grab user input and display various visual representations based on these values.
 
 Some of the specific tasks that we wanted to complete by the end of this Sprint include: a selection list of acid and base pairs for the buffer solutions, ability to incrementally change the volume of available solutions, develop basic graphical components of initial view (beaker, solution and molecules), dynamic visual representations based off of user input (solution volume and type of molecules), basic display of numerical outputs and ability to reset application to beginning state. 
 
@@ -95,7 +95,7 @@ Sprint 2 will implement the various provided background chemistry calculations t
 
 As we near the end of sprint 2 we hope to be on track to begin user testing. If the app looks good enough that we feel we could get good feedback, we have been discussing with the professor about candidates for people to work their way through a lab like a student might and give us feedback. In addition to user testing, we will start adding a test suite in too to make sure our configuration and any changes we make don't break the current build.
 
-In order to achieve these improvements, we will reconfigure some of the logic behind the functionality of certain components.
+Sprint 2 will focus on improving the application now that we have our foundation laid. We would hope to have a testable app as we near the end so that sprint 3 can be mostly polish for the view and continued user testing.
 
 ### Graph ###
 In order to improve the graph we may experiment with a new library. Having a message pop-up with every re-draw is not pleasing to the eyes. Also we need to make sure that in the case of an error, such as a user typing not a number into the input box, doesn't propagate back to the graph and break it. 
@@ -148,4 +148,4 @@ Issues Moved to Sprint 2:
 #12: Transfer data from spreadsheet to json files.
 
 ## Conclusion: Group and Project Status ##
-Overall, our team is pleased with the progress and tasks accomplished within Sprint 1.  There was an initial slow start to production because there was a lot of groundwork that needed to be covered and established.  There were development environment setbacks and a need for outside research as well as various pieces of information required from our sponsor.  Once these issues were more clear and resolved, the speed of our development and completion of features was able to improve.  For the next sprint, we will be improving user input capture logic in order to easily apply mathematical calculations as well update displays using these outputs.  Sprint 2 will be more focused on the background chemistry controlling data outputs versus Sprint 1, which focused on the layout and functionality of major components in the application. 
+Overall, our team is pleased with the progress and tasks accomplished within Sprint 1.  There was an initial slow start to production because there was a lot of groundwork that needed to be covered and established.  There were development environment setbacks and a need for outside research as well as various pieces of information required from our sponsor.  Once these issues were more clear and resolved, the speed of our development and completion of features was able to improve.  For the next sprint, we will be improving user input capture logic in order to easily apply mathematical calculations as well update displays using these outputs.  Sprint 2 will be more focused on the background chemistry controlling data outputs versus Sprint 1, which focused on the layout and functionality of major components in the application.
