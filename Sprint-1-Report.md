@@ -119,5 +119,19 @@ In addition, the equation will be reformatted and improved to create a better us
 Currently, the molecules are statically drawn onto the screen and only when input values change do they change.  The intention for Sprint 2 for improving the molecules is to utilize the same layout and logic but use a more robust graphic rendering technique.  Because of some complications with an initial integration between React libraries, the graphics are not being drawn in the most efficient and logical way for the needed upcoming features.  Because of the effort needed to draw all the various molecules and configurations posed many variables, our main team member working on the graphics decided to use a much simpler technique to display them, but establish the groundwork to improve them for future sprint releases.  This will be done using the integration of react-three and react-three-renderer.  These libraries will allow more dynamic abilities to the molecules, such as position and quantity.
 
 ## Burndown Chart ##
+The following figure is a burndown chart for our Sprint 1.  When reviewing the chart, it is clear that our team had a slow start to development based on reasons previously mentioned.  The overall use of the pipelines and issues with the backlog was a process we were not immediately comfortable with either.  We probably should have included issues regarding the various research and outside tasks that we needed to accomplish before certain parts of the code could be written.  This is something that we would also like to focus on in Sprint 2.
+
+For our issues, we had a number of larger features as individual issues and an epic for the two parts of the graphics.  In the future, it would be beneficial to separate features to even more simplistic terms, so that effort can be more easily estimated as well as increase the accuracy of our reports at the end of each sprint. 
+
+With some of our miscalculations of efforts at the end of Sprint 1, we were unable to complete three issues.  One of the miscalculations was with the amount of effort needed to create and display the various graphics as well as the attempt to integrate chemistry calculations this early in development.  These unforeseen complications caused three issues to be moved to Sprint 2.
+
+Issues Moved to Sprint 2:
+
+#9: Unformatted numerical outputs from user inputs (pH, equations).
+
+#10: Application reset option.
+
+#12: Transfer data from spreadsheet to json files.
+
 ## Overview: Group and Project Status ##
 Overall, our team is pleased with the progress and tasks accomplished within Sprint 1.  There was an initial slow start to production because there was a lot of groundwork that needed to be covered and established.  There were development environment setbacks and a need for outside research as well as various pieces of information required from our sponsor.  Once these issues were more clear and resolved, the speed of our development and completion of features was able to improve.  For the next sprint, we will be improving user input capture logic in order to easily apply mathematical calculations as well update displays using these outputs.  Sprint 2 will be more focused on the background chemistry controlling data outputs versus Sprint 1, which focused on the layout and functionality of major components in the application. 
