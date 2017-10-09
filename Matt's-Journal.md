@@ -26,6 +26,14 @@ Looked on npm for react sliders and attempting to integrate. Worked on a demo D3
 Finished d3plus graph component. More work with getting a slider working
 ## 09/22/2017 (1 hour) ##
 Working demo of slider component. Uses rc-slider, have to investigate config next
+## 09/24/2017 (1 hour) ##
+Changed slider CSS import, working on input box for numbers
+## 09/27/2017 (2 hours) ##
+Improved event handling for the selection forms. Experimenting with holding data in own file
+## 09/28/2017 (2.5 hours) ##
+Added webpack visualizer to see how bundle's space is used. Can help with removing unused imports. Also adding slider output to beaker viz so the level goes up and down accordingly.
+## 10/08/2017 (4 hours) ##
+Tweaked layout so all views are clear for sprint1 demo. Made graph responsive to data in the reaction state, still need to add bar for strong acid/base volume. 
 
 
-## Total Hours: 22 Hours ##
+## Total Hours: 30.5 Hours ##
