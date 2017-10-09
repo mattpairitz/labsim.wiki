@@ -121,6 +121,10 @@ Currently, the molecules are statically drawn onto the screen and only when inpu
 ## Burndown Chart ##
 The following figure is a burndown chart for our Sprint 1.  When reviewing the chart, it is clear that our team had a slow start to development based on reasons previously mentioned.  The overall use of the pipelines and issues with the backlog was a process we were not immediately comfortable with either.  We probably should have included issues regarding the various research and outside tasks that we needed to accomplish before certain parts of the code could be written.  This is something that we would also like to focus on in Sprint 2.
 
+[[images/Sprint1_Burndown.png]]
+
+_Figure 3: Sprint 1 Burndown Chart_
+
 For our issues, we had a number of larger features as individual issues and an epic for the two parts of the graphics.  In the future, it would be beneficial to separate features to even more simplistic terms, so that effort can be more easily estimated as well as increase the accuracy of our reports at the end of each sprint. 
 
 With some of our miscalculations of efforts at the end of Sprint 1, we were unable to complete three issues.  One of the miscalculations was with the amount of effort needed to create and display the various graphics as well as the attempt to integrate chemistry calculations this early in development.  These unforeseen complications caused three issues to be moved to Sprint 2.
