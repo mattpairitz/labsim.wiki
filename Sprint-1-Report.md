@@ -30,6 +30,7 @@ The reactionary components are the portions of the screen that grab the user inp
 The equation view is simply a text div whose contents change based on the state of the buffer checkbox. There are four possible equations. The equations are as follows:
 
 Buffer equations:
+
 Buffer 1 (0.1 M HA + 0.1 M NaA*):		HA + H2O ⇌ H3O+ + A
 
 Buffer 2: (0.1 M HF + 0.1 M NaF*):		HF + H2O ⇌ H3O+ + F
@@ -83,15 +84,23 @@ In order to achieve these improvements, we will reconfigure some of the logic be
 The next step for the equation view is to include the strong acid and base reactions based on the state of both the buffer and strong checkboxes. When ‘None’ is selected, Those equations are as follows:
 
 Add acid equations:
+
 Buffer 1:	H+ + A ⇌ HA
+
 Buffer 2:	H+ + F ⇌ HF
+
 Buffer 3:	H+ + ClO ⇌ HClO
+
 Buffer 4:	H+ + NH3 ⇌ NH4+
 
 Add base equations:
-Buffer 1:	OH + HA ⇌ H2O + A 
+
+Buffer 1:	OH + HA ⇌ H2O + A
+ 
 Buffer 2:	OH + HF ⇌ H2O + F
+
 Buffer 3:	OH + HClO ⇌ H2O + ClO
+
 Buffer 4:	OH + NH4+ ⇌ H2O + NH3
 
 In addition, the equation will be reformatted and improved to create a better user experience.
