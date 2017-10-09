@@ -133,5 +133,5 @@ Issues Moved to Sprint 2:
 
 #12: Transfer data from spreadsheet to json files.
 
-## Overview: Group and Project Status ##
+## Conclusion: Group and Project Status ##
 Overall, our team is pleased with the progress and tasks accomplished within Sprint 1.  There was an initial slow start to production because there was a lot of groundwork that needed to be covered and established.  There were development environment setbacks and a need for outside research as well as various pieces of information required from our sponsor.  Once these issues were more clear and resolved, the speed of our development and completion of features was able to improve.  For the next sprint, we will be improving user input capture logic in order to easily apply mathematical calculations as well update displays using these outputs.  Sprint 2 will be more focused on the background chemistry controlling data outputs versus Sprint 1, which focused on the layout and functionality of major components in the application. 
