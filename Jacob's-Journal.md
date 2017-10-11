@@ -23,8 +23,10 @@ Finally fixed webpack issue. Equation bar added, added potential equation list. 
 Equation.js work, experimenting with disabling slider bar when none is selected
 ### 10/03/2017 (2 hours):
 Equation bar now works as intended, just need to fill in equations. Beginning work on disabling slider bar when none is selected.
-### 10/08/2018 (2 hours):
+### 10/08/2017 (2 hours):
 Equations added for buffers, reaction equations to be added after conclusion of sprint 1. Framework for that added on my personal dev environment.
-### 10/09/2018 (4 hours):
+### 10/09/2017 (4 hours):
 Presentation work, splitting equation from index.js, adding reaction functionality
-### Total Hours: 27
+### 10/11/2017 (3 hours):
+Github issues, created equation.js, added reactions and their functionality with checkboxes, with a bug.
+### Total Hours: 30
