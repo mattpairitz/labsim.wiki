@@ -27,6 +27,6 @@ Equation bar now works as intended, just need to fill in equations. Beginning wo
 Equations added for buffers, reaction equations to be added after conclusion of sprint 1. Framework for that added on my personal dev environment.
 ### 10/09/2017 (4 hours):
 Presentation work, splitting equation from index.js, adding reaction functionality
-### 10/11/2017 (3 hours):
+### 10/11/2017 (4 hours):
 Github issues, created equation.js, added reactions and their functionality with checkboxes, with a bug.
-### Total Hours: 30
+### Total Hours: 31
