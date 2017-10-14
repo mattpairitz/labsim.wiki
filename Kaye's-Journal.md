@@ -42,4 +42,7 @@ Outlined and organized Sprint 1 report. Writing various sections of Sprint 1 Rep
 Writing Sprint 1 report, creating Sprint 1 presentation, fixing final Sprint 1 issues.
 ## 10/09/2017 (.5 hours) ##
 Finishing Sprint 1 report and presentation.
-## Total Hours: 47.5 Hours ##
+## 10/14/2017 (2 hours) ##
+Research on integrating three.js into React and updating molecule canvas.
+
+## Total Hours: 49.5 Hours ##
