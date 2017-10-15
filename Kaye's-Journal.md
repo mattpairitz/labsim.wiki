@@ -44,7 +44,7 @@ Writing Sprint 1 report, creating Sprint 1 presentation, fixing final Sprint 1 i
 Finishing Sprint 1 report and presentation.
 ## 10/14/2017 (4.5 hours) ##
 Research on integrating three.js into React and updating molecule canvas.
-## 10/15/2017 (2.5 hours) ##
+## 10/15/2017 (5 hours) ##
 More updates and code reconfiguration for molecule canvas.
 
-## Total Hours: 54.5 Hours ##
+## Total Hours: 57 Hours ##
