@@ -29,4 +29,6 @@ Equations added for buffers, reaction equations to be added after conclusion of 
 Presentation work, splitting equation from index.js, adding reaction functionality
 ### 10/11/2017 (4 hours):
 Github issues, created equation.js, added reactions and their functionality with checkboxes, with a bug.
-### Total Hours: 31
+### 10/17/2017 (2 hours):
+Working on fixing bug with checkboxes, researching hiding Javascript elements, added mockup submit button
+### Total Hours: 33
