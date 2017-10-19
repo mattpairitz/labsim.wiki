@@ -46,5 +46,7 @@ Finishing Sprint 1 report and presentation.
 Research on integrating three.js into React and updating molecule canvas.
 ## 10/15/2017 (5 hours) ##
 More updates and code reconfiguration for molecule canvas.
+## 10/19/2017 (2 hours) ##
+Fixed bug on graphics for buffer 4 and attempt at overlap issue.
 
-## Total Hours: 57 Hours ##
+## Total Hours: 59 Hours ##
