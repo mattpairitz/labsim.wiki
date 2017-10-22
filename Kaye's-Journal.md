@@ -48,5 +48,7 @@ Research on integrating three.js into React and updating molecule canvas.
 More updates and code reconfiguration for molecule canvas.
 ## 10/19/2017 (2 hours) ##
 Fixed bug on graphics for buffer 4 and attempt at overlap issue.
+## 10/22/2017 (2 hours) ##
+Small changes to three.js canvas. Continue molecule creation code reconfiguration.
 
-## Total Hours: 59 Hours ##
+## Total Hours: 61 Hours ##
