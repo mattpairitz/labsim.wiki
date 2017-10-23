@@ -50,5 +50,7 @@ More updates and code reconfiguration for molecule canvas.
 Fixed bug on graphics for buffer 4 and attempt at overlap issue.
 ## 10/22/2017 (4 hours) ##
 Small changes to three.js canvas. Continue molecule creation code reconfiguration. Basic rotational animations.
+## 10/23/2017 (2 hours) ##
+Improvements to Buffer 4 scene: building NH4 & NH3. Basic animation of two scenes.
 
-## Total Hours: 63 Hours ##
+## Total Hours: 65 Hours ##
