@@ -52,5 +52,7 @@ Fixed bug on graphics for buffer 4 and attempt at overlap issue.
 Small changes to three.js canvas. Continue molecule creation code reconfiguration. Basic rotational animations.
 ## 10/23/2017 (2 hours) ##
 Improvements to Buffer 4 scene: building NH4 & NH3. Basic animation of two scenes.
+## 10/24/2017 (1 hour) ##
+Added z axis rotation animations to all the buffer scenes.
 
-## Total Hours: 65 Hours ##
+## Total Hours: 66 Hours ##
