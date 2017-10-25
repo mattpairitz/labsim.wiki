@@ -31,4 +31,6 @@ Presentation work, splitting equation from index.js, adding reaction functionali
 Github issues, created equation.js, added reactions and their functionality with checkboxes, with a bug.
 ### 10/17/2017 (2 hours):
 Working on fixing bug with checkboxes, researching hiding Javascript elements, added mockup submit button
-### Total Hours: 33
+### 10/20/2017 (2 hours):
+Switched to Sublime Text for editing; worked on researching input field bugs and adding functionality to confirm button
+### Total Hours: 35
