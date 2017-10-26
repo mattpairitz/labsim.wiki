@@ -33,4 +33,6 @@ Github issues, created equation.js, added reactions and their functionality with
 Working on fixing bug with checkboxes, researching hiding Javascript elements, added mockup submit button
 ### 10/20/2017 (2 hours):
 Switched to Sublime Text for editing; worked on researching input field bugs and adding functionality to confirm button
-### Total Hours: 35
+### 10/25/2017 (4 hours):
+Adding constraints to volume selection in buffer, meeting with group members to discuss sprint 2
+### Total Hours: 39
