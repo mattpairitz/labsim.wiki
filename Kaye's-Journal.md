@@ -54,7 +54,7 @@ Small changes to three.js canvas. Continue molecule creation code reconfiguratio
 Improvements to Buffer 4 scene: building NH4 & NH3. Basic animation of two scenes.
 ## 10/24/2017 (1 hour) ##
 Added z axis rotation animations to all the buffer scenes.
-## 10/25/2017 (4 hours) ##
-Team meeting. Added simple pH graphic. Adding strong acid/base molecules to view.
+## 10/25/2017 (5 hours) ##
+Team meeting. Added simple pH graphic. Adding strong acid/base molecules to view.  Wrote sections of Sprint 2 report.
  
-## Total Hours: 70 Hours ##
+## Total Hours: 71 Hours ##
