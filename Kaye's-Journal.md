@@ -58,7 +58,7 @@ Added z axis rotation animations to all the buffer scenes.
 Team meeting. Added simple pH graphic. Adding strong acid/base molecules to view.  Wrote sections of Sprint 2 report.
 ## 10/26/2017 (1 hour) ##
 Worked on writing Sprint 2 report.
-## 10/29/2017 (1 hour) ##
+## 10/29/2017 (2 hours) ##
 Writing Sprint 2 report.
 
-## Total Hours: 73 Hours ##
+## Total Hours: 74 Hours ##
