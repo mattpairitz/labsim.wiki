@@ -56,5 +56,7 @@ Improvements to Buffer 4 scene: building NH4 & NH3. Basic animation of two scene
 Added z axis rotation animations to all the buffer scenes.
 ## 10/25/2017 (5 hours) ##
 Team meeting. Added simple pH graphic. Adding strong acid/base molecules to view.  Wrote sections of Sprint 2 report.
- 
-## Total Hours: 71 Hours ##
+## 10/26/2017 (1 hour) ##
+Worked on writing Sprint 2 report.
+
+## Total Hours: 72 Hours ##
