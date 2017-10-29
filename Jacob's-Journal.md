@@ -35,4 +35,6 @@ Working on fixing bug with checkboxes, researching hiding Javascript elements, a
 Switched to Sublime Text for editing; worked on researching input field bugs and adding functionality to confirm button
 ### 10/25/2017 (4 hours):
 Adding constraints to volume selection in buffer, meeting with group members to discuss sprint 2
-### Total Hours: 39
+### 10/29/2017 (6 hours):
+Fixing constraints issues, combining equation and beaker views, fixing merge conflicts, contributing to report
+### Total Hours: 45
