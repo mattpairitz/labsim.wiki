@@ -29,12 +29,9 @@ Some general reflections regarding Sprint 2 would be the productivity of our tea
 Similarly to Sprint 1, our team had a slow start with this set of implementations.  Being the middle of the semester, we were managing other work loads, which greatly affected our productivity.  Another area that was hindering our progress during this sprint was our communication.  We did not keep contact between our meetings about our various tasks and the activity on GitHub also decreased.  Seeing this issue, we came together to assess the status of our application as well as clearly define our individual tasks.  This shift improved the effectiveness and dynamic of our team.
 
 ### Application Accomplishments ###
-**react-three-renderer**
+**react-three-renderer** A major addition was the moving molecules, which required a lot of researching and experimenting.  Many of the techniques that are available in this area utilize advanced Javascript syntax and functionality and with each iteration through the code it becomes easier to understand.  However, the process is time consuming as well as being able to adapt these ideas to the specific needs of our application.
 
-A major addition was the moving molecules, which required a lot of researching and experimenting.  Many of the techniques that are available in this area utilize advanced Javascript syntax and functionality and with each iteration through the code it becomes easier to understand.  However, the process is time consuming as well as being able to adapt these ideas to the specific needs of our application.
-
-**setState()**
-This specific functionality will be mentioned in the Problems Encountered section, but a significant of research was done to learn and understand the concept of React object states.  As we continue to develop the application, more research will be done to more fully grasp interactions between React components. 
+**setState()** This specific functionality will be mentioned in the Problems Encountered section, but a significant of research was done to learn and understand the concept of React object states.  As we continue to develop the application, more research will be done to more fully grasp interactions between React components. 
 
 ## Problems Encountered ##
 ### UI Layout ###
