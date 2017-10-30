@@ -33,7 +33,22 @@ Improved event handling for the selection forms. Experimenting with holding data
 ## 09/28/2017 (2.5 hours) ##
 Added webpack visualizer to see how bundle's space is used. Can help with removing unused imports. Also adding slider output to beaker viz so the level goes up and down accordingly.
 ## 10/08/2017 (4 hours) ##
-Tweaked layout so all views are clear for sprint1 demo. Made graph responsive to data in the reaction state, still need to add bar for strong acid/base volume. 
+Tweaked layout so all views are clear for sprint1 demo. Made graph responsive to data in the reaction state, still need to add bar for strong acid/base volume.
+## 10/09/2017 (2.5 hours) ##
+Connected graph to input panel, fixing how state is handled in index
+## 10/12/2017 (3 hours) ##
+Experimented with relative layouts and how best to show/hide the views
+## 10/15/2017 (2 hours) ##
+Experimenting with conditional rendering instead of show/hide using selectors
+## 10/16/2017 (2 hours) ##
+Added background color and styling, fixed header and footer height issues. Tweaked font and size to better suite the layout
+## 10/20/2017 (2 hours) ##
+First shot at implementing the chemistry equations. Moderate success
+## 10/24/2017 (1 hour) ##
+Worked on reset button with modal box asking for confirmation
+## 10/08/2017 (3 hours) ##
+Team meeting to discuss sprint progress and intended goals for presentation next week.
+## 10/28/2017 (7 hours) ##
+Prepared labsim for sprint 2 demo tomorrow
 
-
-## Total Hours: 30.5 Hours ##
+## Total Hours: 53 Hours ##
