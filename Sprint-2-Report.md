@@ -17,7 +17,7 @@ We implemented input validation in this sprint. That is, constraints that are re
 ### Chemistry Model ###
 
 ### Graphics ###
-For Sprint 2, there was a large amount of reconfiguration of the molecule view.  The first task was to create a react-three canvas versus a static 2D element to expand the functionality of the molecules.  Once created, the logic for drawing each buffer scene needed to be rearranged.  In broad terms, this code calculates random locations for each of the molecules within the scene and displays them.  When a user selects a strong acid or base, these molecules are also added to the scene.   Basic animation was also added to the molecules.  Currently, they all rotate around a global z-axis point.  
+For Sprint 2, there was a large amount of reconfiguration of the molecule view.  The first task was to create a react-three canvas versus a static 2D element to expand the functionality of the molecules.  Once created, the logic for drawing each buffer scene needed to be rearranged.  In broad terms, this code calculates random locations for each of the molecules within the scene and displays them.  Basic animation was also added to the molecules.  Currently, they all rotate around a global z-axis point.  
 
 Another addition to the graphics was a pH display on the beaker canvas.  It consists of a line and a rectangle shape as well as displaying a text value corresponding the solutions current pH level.  The pH value is calculated based on the user input and provided chemical calculations and then display within this graphic.
 
