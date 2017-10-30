@@ -43,7 +43,7 @@ There is a rather serious bug right now with the way the button disables and the
 ### Graphics ###
 Various issues were encountered when configuring the logic of the molecule representations.  The molecules needed to be drawn using react-three syntax and components, which causes the code to become more bloated and more complicated to build each object.  The time and effort required to implement the various features of the molecules also increases with this complexity.  
 
-A setback for this Sprint was implementing the strong acid and base molecules.  Because of the specific syntax needed, there were some complications connecting the input from users to the code needed to draw the scene.  This issue needed slightly more effort than originally planned.  The code works on a static level but not dynamic. So it should be completed early in Sprint 3.
+A setback for this Sprint was implementing the strong acid and base molecules.  Because of the specific syntax needed, there were some complications connecting the input from users to the code needed to draw the scene.  This issue needed slightly more effort than originally planned.  The code works on a static level but not dynamic.
 
 Another problem encountered was creating multiple instances of the same object.  This feature proved to be more complicated than originally anticipated because each new instance must hold the object’s shape and randomized position vector in three dimensional space.  This is an important feature that will be necessary for animating realistic collision of the molecules.  With further investigation and code reconfiguration, accomplishing this task will be easier so the team decided to push this issue to Sprint 3.
 
