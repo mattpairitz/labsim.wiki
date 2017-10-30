@@ -9,6 +9,7 @@
   * [Presentation](https://docs.google.com/presentation/d/1j1IZUfCsacHeIrqbckLOkeea6TlzwZhQrQBQubMoOPw)
 * [Sprint 1 Report](https://github.com/mattpairitz/labsim/wiki/Sprint-1-Report)
   * [Presentation](https://docs.google.com/a/mail.gvsu.edu/presentation/d/1A2Gbtqgzrj6AkdCk_muBU99lT2iwWissV_egnn7Jhsc/edit?usp=sharing)
+* [Sprint 2 Report](https://github.com/mattpairitz/labsim/wiki/Sprint-2-Report)
 
 ### Journals
 
