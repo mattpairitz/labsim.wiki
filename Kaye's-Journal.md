@@ -60,5 +60,7 @@ Team meeting. Added simple pH graphic. Adding strong acid/base molecules to view
 Worked on writing Sprint 2 report.
 ## 10/29/2017 (5 hours) ##
 Writing Sprint 2 report, small fixes to code.
+## 10/30/2017 (1 hour) ##
+Added Burndown Chart to report, wrote and fixed sections of report.
 
-## Total Hours: 77 Hours ##
+## Total Hours: 78 Hours ##
