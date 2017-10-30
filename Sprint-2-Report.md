@@ -59,6 +59,7 @@ More updates to the molecule animation will be made for Sprint 3.  First, we wil
 
 
 ## Burndown Chart ##
+The following figure is the Burndown Chart for Sprint 2.  It seems to follow a similar pattern as Sprint 1 with an uneven distribution of closed issues. Our slow start was a combination of the problems discussed in earlier sections with planning, productivity and researching.  One issue was moved from Sprint 2 to 3, which was handling the insertions of strong acid and base molecules into the buffer scene.  
 
 ## Group and Project Status ##
 For Sprint 2, our team had some setbacks.  There were some issues with our communication and planning of Sprint 2, which caused a loss of steady productivity.  Once this was addressed, we were able to make significant strides with the application.  These implementations include: UI updates, user input constraints and basic molecule animation.  These features will be improved within Sprint 3 to create an increased user friendly environment and more specific to the client’s expectations.
