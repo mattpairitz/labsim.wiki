@@ -37,4 +37,8 @@ Switched to Sublime Text for editing; worked on researching input field bugs and
 Adding constraints to volume selection in buffer, meeting with group members to discuss sprint 2
 ### 10/29/2017 (6 hours):
 Fixing constraints issues, combining equation and beaker views, fixing merge conflicts, contributing to report
-### Total Hours: 45
+### 10/30/2017 (2 hours):
+Final preparation for report
+### 11/1/2017 (1 hour):
+Meeting for sprint 3 status, beginning work on improving selection panel control
+### Total Hours: 48
