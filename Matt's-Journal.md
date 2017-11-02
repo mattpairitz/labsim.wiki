@@ -50,5 +50,10 @@ Worked on reset button with modal box asking for confirmation
 Team meeting to discuss sprint progress and intended goals for presentation next week.
 ## 10/28/2017 (7 hours) ##
 Prepared labsim for sprint 2 demo tomorrow
+## 10/30/2017 (2 hours) ##
+Researched options for what we need moving forward. Assessed what should be vision for end of sprint 3
+## 11/01/2017 (4 hours) ##
+Refactored code and met with team to discuss workload until next Monday's meeting
 
-## Total Hours: 53 Hours ##
+
+## Total Hours: 59 Hours ##
