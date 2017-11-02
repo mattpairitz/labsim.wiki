@@ -41,4 +41,6 @@ Fixing constraints issues, combining equation and beaker views, fixing merge con
 Final preparation for report
 ### 11/1/2017 (1 hour):
 Meeting for sprint 3 status, beginning work on improving selection panel control
-### Total Hours: 48
+### 11/2/2017 (1.5 hours):
+Meeting with sponsor, adding collapse to selection panel
+### Total Hours: 49.5
