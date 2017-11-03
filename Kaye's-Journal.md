@@ -62,7 +62,9 @@ Worked on writing Sprint 2 report.
 Writing Sprint 2 report, small fixes to code.
 ## 10/30/2017 (1 hour) ##
 Added Burndown Chart to report, wrote and fixed sections of report.
-## 11/1/2017 (4 hours)
+## 11/1/2017 (4 hours) ##
 Worked on minor molecule reconfiguration, looked at bug for connecting user input with acid/base scene.
+## 11/3/2017 (1 hour) ##
+Connecting acid/base to buffer scene.
 
-## Total Hours: 82 Hours ##
+## Total Hours: 83 Hours ##
