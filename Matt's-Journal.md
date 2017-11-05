@@ -54,6 +54,8 @@ Prepared labsim for sprint 2 demo tomorrow
 Researched options for what we need moving forward. Assessed what should be vision for end of sprint 3
 ## 11/01/2017 (4 hours) ##
 Refactored code and met with team to discuss workload until next Monday's meeting
+## 11/04/2017 (3 hours) ##
+Refactored code the rest of the code. Moving next to layout options and the rest of the math
 
 
-## Total Hours: 59 Hours ##
+## Total Hours: 62 Hours ##
