@@ -66,7 +66,7 @@ Added Burndown Chart to report, wrote and fixed sections of report.
 Worked on minor molecule reconfiguration, looked at bug for connecting user input with acid/base scene.
 ## 11/3/2017 (1 hour) ##
 Debugging add acid/base molecules to buffer scene.
-## 11/4/2017 (5 hours) ##
-Fixed issue with adding acid/base molecules to buffer scene. Initial logic for multiple molecule instances.
+## 11/4/2017 (8 hours) ##
+Fixed issue with adding acid/base molecules to buffer scene. Initial logic for multiple molecule instances. Draw 2D molecules for equation canvas.
 
-## Total Hours: 88 Hours ##
+## Total Hours: 91 Hours ##
