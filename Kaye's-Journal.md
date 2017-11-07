@@ -68,5 +68,7 @@ Worked on minor molecule reconfiguration, looked at bug for connecting user inpu
 Debugging add acid/base molecules to buffer scene.
 ## 11/4/2017 (8 hours) ##
 Fixed issue with adding acid/base molecules to buffer scene. Initial logic for multiple molecule instances. Draw 2D molecules for equation canvas.
+## 11/6/2017 (2 hours) ##
+Meeting and minor fixes to animations. Add water molecules to initial buffer scenes.  Fixes to molecule display above equations. 
 
-## Total Hours: 91 Hours ##
+## Total Hours: 93 Hours ##
