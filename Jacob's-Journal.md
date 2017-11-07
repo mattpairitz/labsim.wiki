@@ -45,4 +45,6 @@ Meeting for sprint 3 status, beginning work on improving selection panel control
 Meeting with sponsor, adding collapse to selection panel
 ### 11/6/2017 (3 hours):
 Finished up panel collapse, added several new issues after meeting
-### Total Hours: 52.5
+### 11/7/2017 (4 hours):
+Several small changes to selection panel
+### Total Hours: 56.5
