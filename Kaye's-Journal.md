@@ -70,5 +70,7 @@ Debugging add acid/base molecules to buffer scene.
 Fixed issue with adding acid/base molecules to buffer scene. Initial logic for multiple molecule instances. Draw 2D molecules for equation canvas.
 ## 11/6/2017 (2 hours) ##
 Meeting and minor fixes to animations. Add water molecules to initial buffer scenes.  Fixes to molecule display above equations. 
+## 11/7/2017 (1 hour) ##
+Molecule display of reaction equations.
 
-## Total Hours: 93 Hours ##
+## Total Hours: 94 Hours ##
