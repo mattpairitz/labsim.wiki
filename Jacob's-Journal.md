@@ -47,4 +47,6 @@ Meeting with sponsor, adding collapse to selection panel
 Finished up panel collapse, added several new issues after meeting
 ### 11/7/2017 (4 hours):
 Several small changes to selection panel
-### Total Hours: 56.5
+### 11/8/2017 (2 hours):
+Cleaning up small issues on selection panel; meeting with team to discuss end of sprint 3
+### Total Hours: 58.5
