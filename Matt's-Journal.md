@@ -56,6 +56,9 @@ Researched options for what we need moving forward. Assessed what should be visi
 Refactored code and met with team to discuss workload until next Monday's meeting
 ## 11/04/2017 (3 hours) ##
 Refactored code the rest of the code. Moving next to layout options and the rest of the math
+## 11/06/2017 (4 hours) ##
+Worked on math for lab, found out 2 documents given do not match
+## 11/07/2017 (2 hours) ##
+Continued work on math
 
-
-## Total Hours: 62 Hours ##
+## Total Hours: 69 Hours ##
