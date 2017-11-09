@@ -60,5 +60,7 @@ Refactored code the rest of the code. Moving next to layout options and the rest
 Worked on math for lab, found out 2 documents given do not match
 ## 11/07/2017 (2 hours) ##
 Continued work on math
+## 11/08/2017 (2 hours) ##
+Finished buffer pH, next will be adding strong acid calculations
 
-## Total Hours: 69 Hours ##
+## Total Hours: 71 Hours ##
