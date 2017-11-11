@@ -74,5 +74,7 @@ Meeting and minor fixes to animations. Add water molecules to initial buffer sce
 Molecule display of reaction equations.
 ## 11/8/2017 (2.5 hours) ##
 Fixed acid/base animation issue.  Connect 2D display with user input.
+## 11/10/2017 (2 hours) ##
+Fixed 3D acid / base and buffer molecule configurations.
 
-## Total Hours: 96.5 Hours ##
+## Total Hours: 98.5 Hours ##
