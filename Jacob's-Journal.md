@@ -49,4 +49,6 @@ Finished up panel collapse, added several new issues after meeting
 Several small changes to selection panel
 ### 11/8/2017 (2 hours):
 Cleaning up small issues on selection panel; meeting with team to discuss end of sprint 3
-### Total Hours: 58.5
+### 11/12/2017 (4 hours):
+Wrote sections of the sprint 3 report and did the presentation.
+### Total Hours: 62.5
