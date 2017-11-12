@@ -78,5 +78,7 @@ Fixed acid/base animation issue.  Connect 2D display with user input.
 Fixed 3D acid / base and buffer molecule configurations.  Began outline of Sprint 3 report.
 ## 11/11/2017 (3 hours) ##
 Continue to edit Sprint 3 report.  Experiment with creating multiple instances of molecules on canvas.
+## 11/12/2017 (1 hour) ##
+Wrote sections of Sprint 3 report.
 
-## Total Hours: 104.5 Hours ##
+## Total Hours: 105.5 Hours ##
