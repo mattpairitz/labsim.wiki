@@ -19,10 +19,16 @@ Minor adjustments were made to the look and design of the elements within the ap
 ### 2D / 3D Molecules ###
 Some updates and changes were made to drawing 2D and 3D molecules.  These updates included: reusing previous code for 2D graphic display of molecules, adding and animating acid and base molecules to the scene and fixing 3D molecule configuration.
 
-2D Molecules
-One requirement for the application was to display the molecules of the buffer solution and reactions in conjunction with the corresponding equations.  This was achieved by reusing previous code written in the early stages of molecule creation by drawing static 2D graphics on a canvas.  There are two canvases that are drawn in the equation component with one displaying the selected buffer and the other displaying the acid or base reaction depending on the buffer.  Small changes were made to position the molecules, correct the charges and refactor the code for this functionality.
+**2D Molecules**
 
-3D Molecules
+One requirement for the application was to display the molecules of the buffer solution and reactions in conjunction with the corresponding equations.  This was achieved by reusing previous code written in the early stages of molecule creation by drawing static 2D graphics on a canvas.  There are two canvases that are drawn in the equation component with one displaying the selected buffer and the other displaying the acid or base reaction depending on the buffer.  Figure 1 displays an example of a selected buffer and base with the corresponding molecules.  Small changes were made to position the molecules, correct the charges and refactor the code for this functionality.
+
+[[images/2DMolecules.png]]
+
+_Figure 1: 2D Molecule Canvas_
+
+**3D Molecules**
+
 The first task for updating the 3D graphics was to be able to add the acid and base molecules into each of the buffer scenes depending on the user input.  The next step was to animate them using the same basic technique as the molecules in the buffer solutions.  After this was accomplished, we realized there were several changes that needed to be made to the buffer, acid and base molecule configurations.  Originally, they were separated, but actually needed to be grouped together to show an accurate representation.
 
 ## Progress Reflection ##
@@ -35,6 +41,7 @@ As a whole, were more clear with establishing tasks and tracking these tasks.  W
 Some notable accomplishments for Sprint 3, was the background calculations that are essential to the learning objective of LabSim.
 
 *Chemistry*
+
 ## Problems Encountered ##
 For Sprint 3, some problems encountered were within the mathematical and animation portion of the application. 
 
