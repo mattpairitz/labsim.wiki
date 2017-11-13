@@ -62,5 +62,11 @@ Worked on math for lab, found out 2 documents given do not match
 Continued work on math
 ## 11/08/2017 (2 hours) ##
 Finished buffer pH, next will be adding strong acid calculations
+## 11/10/2017 (1 hour) ##
+Tweaks to layout
+## 11/12/2017 (2 hours) ##
+Add in portion of strong acid calculation
+## 11/13/2017 (2 hours) ##
+Final checks before sprint 3 presentation
 
-## Total Hours: 71 Hours ##
+## Total Hours: 76 Hours ##
