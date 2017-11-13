@@ -16,6 +16,8 @@ To achieve better user navigation, a back button was added to switch between the
 
 Minor adjustments were made to the look and design of the elements within the application.  Some stylistic differences were made to the various button and slider components as well as the layout of the various sections within the application.  These changes helped improve the design of the application.
 ### Mathematical Calculations ###
+With all of the components in a workable state, our next goal was to get the data correct. This sprint was spent interpreting the documents given to describe the formulas and when to use them. The numbers and their intermediate steps are displayed so that us and our testers can pinpoint problems.
+
 ### 2D / 3D Molecules ###
 Some updates and changes were made to drawing 2D and 3D molecules.  These updates included: reusing previous code for 2D graphic display of molecules, adding and animating acid and base molecules to the scene and fixing 3D molecule configuration.
 
@@ -38,7 +40,7 @@ After the previous Sprint, our team has made several improvements that assisted 
 As a whole, were more clear with establishing tasks and tracking these tasks.  We also divided our issues into smaller ones so our progress would show a more accurate display of completed tasks.  Overall, this is noticeable difference when looking at the burndown chart.
 
 ### Application Accomplishments ###
-Some notable accomplishments for Sprint 3, was the background calculations that are essential to the learning objective of LabSim.
+Some notable accomplishments for Sprint 3 were the background calculations that are essential to the learning objective of LabSim. 
 
 *Chemistry*
 
@@ -46,6 +48,9 @@ Some notable accomplishments for Sprint 3, was the background calculations that 
 For Sprint 3, some problems encountered were within the mathematical and animation portion of the application. 
 
 ### Chemistry Mathematics ###
+The two documents provided for the math were different. One was an excel spreadsheet and the other was a typed pdf of equations. The excel spreadsheet, as we came to learn, used an approximation method that was different than the typed equation and the notation for variables slightly different. Although it is no longer a problem it highlighted a certain type of obstacle that stems from working with a group of clients. By understanding the issue at hand, the resolution was easy with help from the professor.
+
+
 ### Molecule Animations ###
 Some issues were encountered with the molecule animations, such as adding multiple instances of an object.  This  feature has and will require more effort than initially intended.  In addition, our sponsor and team were discussing molecule animations and the desired feature would include several behaviors of multiple molecules within each buffer.  We reached a compromise after discussing an effective way that would meet the need of the application, but also stayed in the scope of the project.  We decided to work on isolating only one set of reacting molecules that would interact, which would decrease functionality but is more of a reasonable implementation for the current status of the project. 
 
@@ -56,6 +61,8 @@ The projected progress of the application upon the final weeks of production wil
 With the final weeks of production, the UI will continue to be modified based on feedback from our sponsor and other users.  Some of these changes will include the display of the calculated data and the connection between the various views of the application, for example, the beaker and molecule graphics.
 
 ### Data Displays ###
+One minor fix to the data displays was to choose a library other than D3.js so there is no re-rendering message. This has been moved to Sprint 4 because there were other more pressing issues and for this early testing phase, D3.js will work well.
+
 ### Molecule Animations ###
 The projected progress of the molecule animations is to isolate the molecules involved in the reaction and display the interaction between them.  We will focus on the first buffer solution because it acts as a base case and then if possible will use the same technique with the other buffers.  The other feature that we would like to implement is multiple instances of same molecules based on volume.
 
