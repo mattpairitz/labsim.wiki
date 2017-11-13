@@ -62,5 +62,9 @@ The projected progress of the molecule animations is to isolate the molecules in
 ## Burndown Chart ##
 The burndown Chart for Sprint 3 shows displays the listed improvements with our teams productivity.  Unlike previous sprints, our team was able to accomplish tasks in the early stages as well as relatively consistently throughout the sprint.  One issue was again moved to the final production of the application, which is adding multiple instances of the molecules on the canvas.  Based on some discussions and necessary reconfigurations with our sponsor, it made more sense to keep this issue in the backlog. 
 
+[[images/Sprint3_Chart.png]]
+
+_Figure 2: Sprint 3 Burndown_
+
 ## Project & Group Status ##
 Overall, our team was more productive and effective at accomplishing the tasks of Sprint 3.  We made drastic improvements to our team management that were visible on our burndown chart.  These will be carried over into our next weeks of production to produce the final application.
