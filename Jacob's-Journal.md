@@ -51,4 +51,6 @@ Several small changes to selection panel
 Cleaning up small issues on selection panel; meeting with team to discuss end of sprint 3
 ### 11/12/2017 (4 hours):
 Wrote sections of the sprint 3 report and did the presentation.
-### Total Hours: 62.5
+### 11/13/2017 (2.5 hours):
+Finished up presentation, meeting with group members and discussing presentation
+### Total Hours: 65
