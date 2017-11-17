@@ -53,4 +53,6 @@ Cleaning up small issues on selection panel; meeting with team to discuss end of
 Wrote sections of the sprint 3 report and did the presentation.
 ### 11/13/2017 (2.5 hours):
 Finished up presentation, meeting with group members and discussing presentation
-### Total Hours: 65
+### 11/16/2017 (4 hours):
+Visually improved beaker, fixed a small bug with equation view
+### Total Hours: 69
