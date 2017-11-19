@@ -80,5 +80,7 @@ Fixed 3D acid / base and buffer molecule configurations.  Began outline of Sprin
 Continue to edit Sprint 3 report.  Experiment with creating multiple instances of molecules on canvas.
 ## 11/12/2017 (4 hours) ##
 Wrote sections of Sprint 3 report. Edited sections of report and transferred document to wiki.
+## 11/19/2017 (4 hours) ##
+Planning animation of molecules. Added basic shift of acid reaction molecule positions.
 
-## Total Hours: 108.5 Hours ##
+## Total Hours: 112.5 Hours ##
