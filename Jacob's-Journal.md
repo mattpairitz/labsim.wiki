@@ -55,4 +55,8 @@ Wrote sections of the sprint 3 report and did the presentation.
 Finished up presentation, meeting with group members and discussing presentation
 ### 11/16/2017 (4 hours):
 Visually improved beaker, fixed a small bug with equation view
-### Total Hours: 69
+### 11/27/2017 (1 hour):
+Met with team to discuss poster and end of project, worked on a bit of code cleanup
+### 11/28/2017 (4 hours):
+Poster work
+### Total Hours: 75
