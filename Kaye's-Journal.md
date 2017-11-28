@@ -82,5 +82,7 @@ Continue to edit Sprint 3 report.  Experiment with creating multiple instances o
 Wrote sections of Sprint 3 report. Edited sections of report and transferred document to wiki.
 ## 11/19/2017 (4 hours) ##
 Planning animation of molecules. Added basic shift of acid reaction molecule positions.
+## 11/27/2017 (2 hours) ##
+Small changes poster layout and information planning. 
 
-## Total Hours: 112.5 Hours ##
+## Total Hours: 114.5 Hours ##
