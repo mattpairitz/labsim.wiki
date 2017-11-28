@@ -84,7 +84,7 @@ Wrote sections of Sprint 3 report. Edited sections of report and transferred doc
 Planning animation of molecules. Added basic shift of acid reaction molecule positions.
 ## 11/27/2017 (2 hours) ##
 Small changes poster layout and information planning.
-## 11/28/2017 (1.5 hours) ##
-Fixed animation updates. 
+## 11/28/2017 (2.5 hours) ##
+Fixed animation updates. Poster additions.
 
-## Total Hours: 116 Hours ##
+## Total Hours: 117 Hours ##
