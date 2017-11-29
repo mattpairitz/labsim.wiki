@@ -13,7 +13,7 @@
   * [Presentation](https://docs.google.com/presentation/d/1YD2GLQS_lmFQMHyZIYV4APorydpiPSGyVv1BfAA-65U/edit?usp=sharing)
 * [Sprint 3 Report](https://github.com/mattpairitz/labsim/wiki/Sprint-3-Report)
   * [Presentation](https://docs.google.com/presentation/d/1XB_nY3fY-RwkvrVLE8jOmu5VLb-N0m_NvISNOW6aWsg/edit?usp=sharing)
-* [Poster](https://docs.google.com/a/mail.gvsu.edu/presentation/d/1qdvfcDkwdNPnun61s-uA0CeM5kYPtrJYfO6UTrt1JmM/edit?usp=sharing)
+* [Poster](https://docs.google.com/a/mail.gvsu.edu/presentation/d/1qdvfcDkwdNPnun61s-uA0CeM5kYPtrJYfO6UTrt1JmM/edit?usp=sharing),[PDF](file:///Users/Me/Desktop/467/Capstone%20Poster.pdf)
 ### Journals
 
 * [Matt's Journal](https://github.com/mattpairitz/labsim/wiki/Matt's-Journal)
