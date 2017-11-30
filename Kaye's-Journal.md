@@ -86,5 +86,7 @@ Planning animation of molecules. Added basic shift of acid reaction molecule pos
 Small changes poster layout and information planning.
 ## 11/28/2017 (2.5 hours) ##
 Fixed animation updates. Poster additions.
+## 11/30/2017 (1 hour) ##
+Added reaction buttons to move molecule positions.
 
-## Total Hours: 117 Hours ##
+## Total Hours: 118 Hours ##
