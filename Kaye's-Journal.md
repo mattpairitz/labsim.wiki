@@ -88,5 +88,7 @@ Small changes poster layout and information planning.
 Fixed animation updates. Poster additions.
 ## 11/30/2017 (1 hour) ##
 Added reaction buttons to move molecule positions.
+## 12/5/2017 (2.25) ##
+Meeting with sponsor.  Working on reaction animations based on feedback.  Fixed incorrect molecule configuration.
 
-## Total Hours: 118 Hours ##
+## Total Hours: 120.25 Hours ##
