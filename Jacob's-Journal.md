@@ -59,4 +59,6 @@ Visually improved beaker, fixed a small bug with equation view
 Met with team to discuss poster and end of project, worked on a bit of code cleanup
 ### 11/28/2017 (4 hours):
 Poster work
-### Total Hours: 75
+### 12/6/2017 (3 hours):
+Work on reducing lag from graph, team meeting, division of labor for final presentation, picking up poster, preparing for project day
+### Total Hours: 78
