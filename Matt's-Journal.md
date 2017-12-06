@@ -68,5 +68,20 @@ Tweaks to layout
 Add in portion of strong acid calculation
 ## 11/13/2017 (2 hours) ##
 Final checks before sprint 3 presentation
+## 11/16/2017 (2 hours) ##
+Removed redundancies in code
+## 11/18/2017 (1 hour) ##
+Put layout into a new template
+## 11/20/2017 (4 hours) ##
+Worked on math
+## 11/27/2017 (2 hours) ##
+Met with group, worked on math
+## 11/30/2017 (2 hours) ##
+Reorganized layout based on user feedback, still have lag issue
+## 12/02/2017 (2 hours) ##
+Worked on poster, still working on math
+## 12/05/2017 (3 hours) ##
+Code clean-ups, looking to close out math and layout issues soon
 
-## Total Hours: 76 Hours ##
+
+## Total Hours: 92 Hours ##
