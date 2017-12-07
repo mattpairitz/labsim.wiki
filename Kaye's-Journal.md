@@ -90,5 +90,7 @@ Fixed animation updates. Poster additions.
 Added reaction buttons to move molecule positions.
 ## 12/5/2017 (4.25) ##
 Meeting with sponsor.  Working on reaction animations based on feedback.  Fixed incorrect 2D / 3D molecule configurations.
+## 12/6/2017 (3.75) ##
+Team meeting, todo list and housekeeping items.  Wrote short abstract.  Started outline of Final Report and Lightning Talk slides.
 
-## Total Hours: 122.25 Hours ##
+## Total Hours: 125 Hours ##
