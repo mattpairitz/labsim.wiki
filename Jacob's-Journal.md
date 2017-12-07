@@ -61,6 +61,6 @@ Met with team to discuss poster and end of project, worked on a bit of code clea
 Poster work
 ### 12/6/2017 (3 hours):
 Work on reducing lag from graph, team meeting, division of labor for final presentation, picking up poster, preparing for project day
-### 12/7/2017 (2 hours):
-PCEC Project Day
-### Total Hours: 80
+### 12/7/2017 (3 hours):
+PCEC Project Day, closed out issues from feedback
+### Total Hours: 81
