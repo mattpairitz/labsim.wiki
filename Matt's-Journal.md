@@ -82,6 +82,7 @@ Reorganized layout based on user feedback, still have lag issue
 Worked on poster, still working on math
 ## 12/05/2017 (3 hours) ##
 Code clean-ups, looking to close out math and layout issues soon
+## 12/08/2017 (2 hours) ##
+Meeting with sponsor, minor fixes to labels and layout
 
-
-## Total Hours: 92 Hours ##
+## Total Hours: 94 Hours ##
