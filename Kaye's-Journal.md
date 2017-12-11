@@ -92,7 +92,9 @@ Added reaction buttons to move molecule positions.
 Meeting with sponsor.  Working on reaction animations based on feedback.  Fixed incorrect 2D / 3D molecule configurations.
 ## 12/6/2017 (3.75) ##
 Team meeting, todo list and housekeeping items.  Wrote short abstract.  Started outline of Final Report and Lightning Talk slides.
-### 12/9/2017 (2 hours) ##
+## 12/9/2017 (2 hours) ##
 Fixed UI inconsistency and few other minor changes to simple reaction animation buttons.
+## 12/11/2017 (2 hours) ##
+React button conditions. Randomize molecule position buttons.
 
-## Total Hours: 127 Hours ##
+## Total Hours: 129 Hours ##
