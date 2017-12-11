@@ -94,7 +94,7 @@ Meeting with sponsor.  Working on reaction animations based on feedback.  Fixed 
 Team meeting, todo list and housekeeping items.  Wrote short abstract.  Started outline of Final Report and Lightning Talk slides.
 ## 12/9/2017 (2 hours) ##
 Fixed UI inconsistency and few other minor changes to simple reaction animation buttons.
-## 12/11/2017 (2 hours) ##
-Lightening Talk PPT slides. React button conditions. Randomize molecule position buttons.
+## 12/11/2017 (4 hours) ##
+Lightening Talk PPT slides. React button conditions. Randomize molecule position buttons. Remaining HCl reactions and NaOH reactions.
 
-## Total Hours: 129 Hours ##
+## Total Hours: 131 Hours ##
