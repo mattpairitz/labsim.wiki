@@ -95,6 +95,6 @@ Team meeting, todo list and housekeeping items.  Wrote short abstract.  Started 
 ## 12/9/2017 (2 hours) ##
 Fixed UI inconsistency and few other minor changes to simple reaction animation buttons.
 ## 12/11/2017 (2 hours) ##
-React button conditions. Randomize molecule position buttons.
+Lightening Talk PPT slides. React button conditions. Randomize molecule position buttons.
 
 ## Total Hours: 129 Hours ##
