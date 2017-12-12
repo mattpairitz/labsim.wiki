@@ -17,7 +17,7 @@
   * [PDF](https://drive.google.com/a/mail.gvsu.edu/file/d/1LRYOlOZLd-JfidOAHRffDSskkWz-qv1Q/view?usp=sharing)
 * [Final Report](https://github.com/mattpairitz/labsim/wiki/Final-Report)
   * [Presentation](https://docs.google.com/presentation/d/1ceTAWFftCsO9Mh7TpK2m7MHwYPx4LHgIFAhSEJoJhdw/edit?usp=sharing)
-  * [Video](https://drive.google.com/open?id=1vc7jwXM-OMd-UbvQ8iJ0bDlCo9t1KlLq)
+  * [Video](https://drive.google.com/open?id=1eHsfWn1QmXGKkKqHwDejgIFROnYdCNBT)
 
 ### Journals
 
