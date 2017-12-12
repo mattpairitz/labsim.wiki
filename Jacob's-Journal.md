@@ -63,4 +63,8 @@ Poster work
 Work on reducing lag from graph, team meeting, division of labor for final presentation, picking up poster, preparing for project day
 ### 12/7/2017 (3 hours):
 PCEC Project Day, closed out issues from feedback
-### Total Hours: 81
+### 12/8/2017 (2 hours):
+Met with sponsor, planned out video, deciding final issues
+### 12/12/2017 (8 hours):
+Filmed video, got project onto cis.gvsu.edu
+### Total Hours: 90
