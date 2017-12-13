@@ -15,6 +15,9 @@ With the various changes of inputs, the displays on the screen are updated.  The
 
 ## Interactive Simulations for Chemistry Learning: Modeling Buffer Solutions ##
 
+## Software Tools for Development ##
+The application is written in a Node.js environment using React for most of the front-end work and Webpack for compilation and testing. Working with Node was not new but starting from scratch was. Learning about dependencies and trying to keep the size of our application from bloating were two difficulties faced early on. Eventually, learning more about Webpack's plugins and other features of Node, I was able to have a moderately sized application that has minimal latency issues.
+
 ## Web Application Design ##
 The application consists of three display components: Beaker, Animation and Graph.  All of these displays as well as the equations and results are interconnected based on the user inputs from the side menus and calculations that correspond to the selections.  Three main displays can be toggled on/off for users to be able to experience and access all representations of data independently or cohesively.  In addition, the user is able to reset the application to begin the simulation again. 
 
@@ -65,8 +68,10 @@ The molecule animations are built using react-three-render library to utilize th
 When the molecules are drawn on the canvas, they are placed in random locations rotating around the z-axis.  The “Randomize” button re-randomizes the locations of the molecules.  The “React” and “UNreact” buttons are disabled before either an acid or base is added into the scene.  Once either HCl or NaOH is added, the buttons will show the corresponding reaction.  The reaction buttons isolate the participating molecules and shift their position to the center of the canvas to show the reaction. The unreact button randomizes the isolated molecules in order to show the reaction again.  
 
 ### Graph ###
+The graph displays the initial molarity of the reactants. When volume, buffer identity, or strong acid/base is changed, those changes are reflected in the graph. The graph is built using the d3plus-react library. For some time, there was an issue with too many re-renders being issued by the changing volumes which, in turn, made it harder to accurately set the volume but this problem was solved by not changing the volume until the mouse is released. 
 
 ### Results ###
+The results table holds the information for the lab. Each table cell has a corresponding value below it which updates when the state values are changed. The values displayed are: pH, Ka (dissociation constant), pKa, and the final molarity of the weak acid, conjugate base, and strong acid/base if it is present. 
 
 ## Software Engineering Code of Ethics and Professional Practice ##
 ### Principle 1: _PUBLIC_ ###
@@ -115,6 +120,15 @@ Overall, our team scheduled weekly meetings with our sponsor in addition to team
 
 ### Individual Reflections ###
 **Matt**
+
+Through the course of this capstone I feel I now understand myself better as a developer, leader, and team member. Fulfilling each role at the proper time and with the proper motivation was a task that I managed but still have much room for improvement with. Balancing realistic design goals with the actual rubber-meeting-road code changes was a balance I hadn't much practice with. This project was an excellent test in long- and short-term goal setting.
+
+Building off of previous internship and academic experience, I was able to help start my team off with a development environment. From this point, trying to define a logical breakdown of the work was a continuous issue. By the end of sprint 2, as a team, we got together and fleshed out who would "own" certain parts of the application and this ended up serving us very well.
+
+In the end, I was able to help get the project started, layout the components, and make the graph, results table, as well as periodic code re-writes and clean-up. On my own, however, most of this would have been impossible or, at the very least, much more difficult if it weren't for my team members. Kaye played a key role in managing the documents that we turned in as well as the presentation slides while still making great strides on her animation. Jake was crucial in making the detail-oriented changes to the user input panel as well as making the final demo video. 
+
+I was very happy to be placed with the team members I got and I am proud of the final product. Working with a Professor was a big help too, Professor VandenPlas was truly nothing but complimentary of our work and I am thankful for her encouragement. 
+
 
 **Kaye**
 
