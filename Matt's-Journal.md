@@ -84,5 +84,11 @@ Worked on poster, still working on math
 Code clean-ups, looking to close out math and layout issues soon
 ## 12/08/2017 (2 hours) ##
 Meeting with sponsor, minor fixes to labels and layout
+## 12/11/2017 (2 hours) ##
+Reduced bundle size, removed npm redundancies incurred through project
+## 12/12/2017 (4 hours) ##
+Fixed input box errors, fixes to how state is updated by the sliders. Added final molarity to table instead of initial molarity
+## 12/13/2017 (4 hours) ##
+Meet with sponsor, discussed final coloring, labels, and put the app onto MSU's host
 
-## Total Hours: 94 Hours ##
+## Total Hours: 104 Hours ##
