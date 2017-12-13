@@ -25,6 +25,7 @@ _Figure 1: LabSim Web Application Screenshot_
 The user interaction with the application is handled by two main input menus.  These menus control the various user selections to configure the desired buffer solution.  The simulation consists of the buffer selection menu and the strong acid or base selection menu.
 
 [[images/Menus.png]]
+
 _Figure 2: Selection Menus_
 
 **Buffer Selection**
@@ -39,6 +40,7 @@ The strong selection menu consists of 3 options, none, a strong acid (HCl) and a
 The beaker display consists of a 2D graphic of a chemistry beaker and pH dropper.  The volume of the solution increases and decreases with the selected volumes of the buffer and strong acid or base by converting the change of mL into a change in pixels.  The dropper displays the current pH of the solution, which is calculated using a formula. This formula uses the quadratic formula with a, b, and c being two molarities and a dissociation constant. The result is a variable x which, when the negative log is taken, returns the pH.
 
 _Table 1: Buffer and Reaction Equations_
+
 [[images/EquationTable.png]]
 
 The equation display consists of four different buffer equations and a strong acid and base reaction equation for each that are listed in Table 1.  Above the equations, 2D representations of the molecules are displayed to further illustrate the equations.  The 2D graphics are of each molecule is individual and then combined when creating various configurations from the user inputs.  Each molecule is drawn by calling the corresponding function that sets the correct size, shape, color and charge.  The compounds are drawn by a combination of molecule functions to form the correct shape configurations. Ex: Drawing NH4Cl would draw 1 N molecule, 4 H molecules at 90° and 1 Cl molecule.
@@ -48,6 +50,10 @@ The second display of the application is the molecule animation.  This display c
 
 _Table 2: Molecule Shape and Color_
 
+[[images/Molecule_ShapeColor_cropped.png]]
+
+
+[[images/MoleculeDesign1.jpg]]
 _Figure 3: Molecule Design and Configurations_
 
 **Canvas and Molecule Creation**
