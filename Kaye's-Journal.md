@@ -96,5 +96,7 @@ Team meeting, todo list and housekeeping items.  Wrote short abstract.  Started 
 Fixed UI inconsistency and few other minor changes to simple reaction animation buttons.
 ### 12/11/2017 (8.5 hours) ###
 Lightening Talk PPT slides. React button conditions. Randomize molecule position buttons. Remaining HCl reactions and NaOH reactions.  Organized and wrote sections of final report. 
+### 12/12/2017 (3.5 hours) ###
+Editing and writing final report. Transferred report to GitHub wiki.
 
-## Total Hours: 135.5 Hours ##
+## Total Hours: 139 Hours ##
